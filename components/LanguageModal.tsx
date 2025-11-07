@@ -37,5 +37,3 @@ export function LanguageModal({ open, onClose }: LanguageModalProps) {
     </Modal>
   );
 }
-
-

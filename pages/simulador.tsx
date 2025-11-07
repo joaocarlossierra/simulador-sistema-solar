@@ -5,7 +5,13 @@ import { InfoPanel } from '@/components/InfoPanel';
 import { ChatPanel } from '@/components/ChatPanel';
 import { useI18n } from '@/lib/i18n/LanguageProvider';
 
-type RenderItem = { mesh: THREE.Mesh; body: Body; angle?: number; speed?: number; parent?: THREE.Object3D };
+type RenderItem = {
+  mesh: THREE.Mesh;
+  body: Body;
+  angle?: number;
+  speed?: number;
+  parent?: THREE.Object3D;
+};
 
 export default function SimuladorPage() {
   const mountRef = React.useRef<HTMLDivElement | null>(null);
@@ -38,7 +44,11 @@ export default function SimuladorPage() {
 
     // Helper to create a sphere for a body
     function createBodySphere(body: Body, parent?: THREE.Object3D) {
-      const geometry = new THREE.SphereGeometry(Math.max(1000, body.radiusKm * SCALE_RADIUS), 32, 16);
+      const geometry = new THREE.SphereGeometry(
+        Math.max(1000, body.radiusKm * SCALE_RADIUS),
+        32,
+        16,
+      );
       const material = new THREE.MeshStandardMaterial({ color: body.color ?? 0xffffff });
       const mesh = new THREE.Mesh(geometry, material);
       (parent ?? scene).add(mesh);
@@ -107,7 +117,12 @@ export default function SimuladorPage() {
     function animate() {
       requestAnimationFrame(animate);
       for (const item of objects) {
-        if (item.body.parentId && typeof item.angle === 'number' && typeof item.speed === 'number' && typeof item.body.meanDistanceKm === 'number') {
+        if (
+          item.body.parentId &&
+          typeof item.angle === 'number' &&
+          typeof item.speed === 'number' &&
+          typeof item.body.meanDistanceKm === 'number'
+        ) {
           item.angle += item.speed;
           const r = item.body.meanDistanceKm * SCALE_DISTANCE;
           item.mesh.position.set(Math.cos(item.angle) * r, 0, Math.sin(item.angle) * r);
@@ -140,5 +155,3 @@ export default function SimuladorPage() {
     </div>
   );
 }
-
-

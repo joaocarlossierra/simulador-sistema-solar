@@ -15,5 +15,3 @@ export function Button({ variant = 'primary', style, ...props }: ButtonProps) {
   };
   return <button {...props} style={{ ...base, ...style }} />;
 }
-
-

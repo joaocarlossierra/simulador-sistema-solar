@@ -9,5 +9,3 @@ export default function MyApp({ Component, pageProps }: AppProps) {
     </LanguageProvider>
   );
 }
-
-

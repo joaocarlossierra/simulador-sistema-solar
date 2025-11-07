@@ -1,6 +1,14 @@
 import { getBodyById } from '@/lib/data/bodies';
 
-export async function generateReply({ bodyId, message, locale }: { bodyId: string; message: string; locale: string; }) {
+export async function generateReply({
+  bodyId,
+  message,
+  locale,
+}: {
+  bodyId: string;
+  message: string;
+  locale: string;
+}) {
   const body = getBodyById(bodyId);
   const displayName = body ? Object.values(body.name)[0] : 'Unknown';
 
@@ -17,5 +25,3 @@ export async function generateReply({ bodyId, message, locale }: { bodyId: strin
   const render = templates[locale] ?? templates['en-US'];
   return render(displayName, message);
 }
-
-

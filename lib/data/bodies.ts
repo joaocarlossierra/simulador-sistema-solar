@@ -205,7 +205,7 @@ export const bodies: Body[] = [
     type: 'planet',
     meanDistanceKm: 2_877_000_000,
     radiusKm: 25_362,
-    massKg: 8.6810e25,
+    massKg: 8.681e25,
     color: 0x99e6ff,
   },
   {
@@ -235,5 +235,3 @@ export function getBodyById(id: string): Body | undefined {
 export function getChildrenOf(parentId: string): Body[] {
   return bodies.filter((b) => b.parentId === parentId);
 }
-
-

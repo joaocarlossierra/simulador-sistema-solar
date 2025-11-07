@@ -10,5 +10,3 @@ export async function generateReply(params: GenerateReplyParams): Promise<string
   // Futuro: aqui poderíamos trocar por OpenAI/Groq com base em env vars.
   return mockGenerateReply(params);
 }
-
-

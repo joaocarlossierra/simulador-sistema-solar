@@ -25,5 +25,3 @@ export function Menu({ onOpenLanguage }: MenuProps) {
     </div>
   );
 }
-
-

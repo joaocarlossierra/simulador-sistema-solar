@@ -29,10 +29,7 @@ export function ChatPanel({ bodyId }: ChatPanelProps) {
       const data: { reply: string } = await res.json();
       setMessages((m) => [...m, { role: 'assistant', text: data.reply }]);
     } catch (e) {
-      setMessages((m) => [
-        ...m,
-        { role: 'assistant', text: 'Error: could not generate reply.' },
-      ]);
+      setMessages((m) => [...m, { role: 'assistant', text: 'Error: could not generate reply.' }]);
     } finally {
       setLoading(false);
     }
@@ -69,5 +66,3 @@ export function ChatPanel({ bodyId }: ChatPanelProps) {
     </div>
   );
 }
-
-
