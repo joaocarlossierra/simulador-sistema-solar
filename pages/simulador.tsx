@@ -7,6 +7,7 @@ import { ChatPanel } from '@/components/ChatPanel';
 import { LanguageModal } from '@/components/LanguageModal';
 import { Button } from '@/ui/Button';
 import { useI18n } from '@/lib/i18n/LanguageProvider';
+import { getLocaleFlag } from '@/lib/i18n/flags';
 
 type RenderItem = {
   mesh: THREE.Mesh;
@@ -18,10 +19,11 @@ type RenderItem = {
 
 export default function SimuladorPage() {
   const mountRef = React.useRef<HTMLDivElement | null>(null);
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const [selectedId, setSelectedId] = React.useState<string | undefined>(undefined);
   const [langOpen, setLangOpen] = React.useState(false);
   const [planetScale, setPlanetScale] = React.useState(1); // 1x default
+  const [clearAllSignal, setClearAllSignal] = React.useState(0);
 
   React.useEffect(() => {
     if (!mountRef.current) return;
@@ -199,26 +201,18 @@ export default function SimuladorPage() {
 
   return (
     <>
-      <Button
-        variant="secondary"
-        onClick={() => setLangOpen(true)}
-        style={{ position: 'fixed', top: 12, right: 12, zIndex: 2000 }}
-      >
-        {t('language')}
-      </Button>
       <LanguageModal open={langOpen} onClose={() => setLangOpen(false)} />
-      <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', height: '100vh', width: '100vw' }}>
-        <div ref={mountRef} />
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateRows: 'auto auto 1fr',
-            gap: 12,
-            padding: 12,
-            minHeight: 0,
-            overflow: 'hidden',
-          }}
-        >
+      <div className="sim-layout">
+        <div ref={mountRef} className="sim-canvas" />
+        <div className="sim-sidebar">
+          <div className="row" style={{ justifyContent: 'flex-end' }}>
+            <Button variant="secondary" onClick={() => setClearAllSignal((n) => n + 1)}>
+              Nova conversa
+            </Button>
+            <Button variant="secondary" onClick={() => setLangOpen(true)} aria-label={t('language')}>
+              {getLocaleFlag(locale)}
+            </Button>
+          </div>
           <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <label style={{ whiteSpace: 'nowrap' }}>Escala dos planetas</label>
             <input
@@ -236,7 +230,11 @@ export default function SimuladorPage() {
           <div style={{ display: 'flex', flexDirection: 'column', minHeight: 0 }}>
             <h3 style={{ marginTop: 0 }}>{t('chat')}</h3>
             <div style={{ flex: 1, minHeight: 0 }}>
-              <ChatPanel bodyId={selectedId} />
+              <ChatPanel
+                bodyId={selectedId}
+                clearSignal={clearAllSignal}
+                onChangeBody={(id) => setSelectedId(id)}
+              />
             </div>
           </div>
         </div>

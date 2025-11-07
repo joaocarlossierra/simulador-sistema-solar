@@ -4,6 +4,7 @@ export type GenerateReplyParams = {
   bodyId: string;
   message: string;
   locale: string;
+  history?: Array<{ role: 'user' | 'assistant'; text: string }>;
 };
 
 export async function generateReply(params: GenerateReplyParams): Promise<string> {

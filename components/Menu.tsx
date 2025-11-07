@@ -2,6 +2,7 @@ import * as React from 'react';
 import { Button } from '@/ui/Button';
 import { useRouter } from 'next/router';
 import { useI18n } from '@/lib/i18n/LanguageProvider';
+import { getLocaleFlag } from '@/lib/i18n/flags';
 
 type MenuProps = {
   onOpenLanguage: () => void;
@@ -9,7 +10,7 @@ type MenuProps = {
 
 export function Menu({ onOpenLanguage }: MenuProps) {
   const router = useRouter();
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
 
   return (
     <div className="container" style={{ textAlign: 'center', marginTop: 80 }}>
@@ -18,8 +19,8 @@ export function Menu({ onOpenLanguage }: MenuProps) {
         <Button onClick={() => router.push('/simulador')} style={{ minWidth: 160 }}>
           {t('play')}
         </Button>
-        <Button variant="secondary" onClick={onOpenLanguage} style={{ minWidth: 160 }}>
-          {t('language')}
+        <Button variant="secondary" onClick={onOpenLanguage} style={{ minWidth: 56 }} aria-label={t('language')}>
+          {getLocaleFlag(locale)}
         </Button>
       </div>
     </div>

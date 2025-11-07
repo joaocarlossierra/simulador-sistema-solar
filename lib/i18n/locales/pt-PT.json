@@ -4,6 +4,8 @@
   "language": "Idioma",
   "chat": "Chat",
   "send": "Enviar",
+  "clear": "Limpar",
+  "typing": "A escrever...",
   "selectBody": "Seleccione um corpo celeste",
   "info.distance": "Distância média (km)",
   "info.radius": "Raio (km)",

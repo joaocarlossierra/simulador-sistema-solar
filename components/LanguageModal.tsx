@@ -2,6 +2,7 @@ import * as React from 'react';
 import { Modal } from '@/ui/Modal';
 import { useI18n } from '@/lib/i18n/LanguageProvider';
 import type { Locale } from '@/lib/i18n/I18nTypes';
+import { getLocaleFlag } from '@/lib/i18n/flags';
 
 const options: Locale[] = ['pt-BR', 'pt-PT', 'en-US', 'en-GB', 'es-ES', 'es-MX', 'es-UY'];
 
@@ -30,7 +31,8 @@ export function LanguageModal({ open, onClose }: LanguageModalProps) {
               borderColor: opt === locale ? '#1f6feb' : 'rgba(255,255,255,0.12)',
             }}
           >
-            {opt}
+            <span style={{ fontSize: 20, marginRight: 8 }}>{getLocaleFlag(opt)}</span>
+            <span style={{ opacity: 0.9 }}>{opt}</span>
           </button>
         ))}
       </div>
