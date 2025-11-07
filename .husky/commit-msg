@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+. "/home/grazi/Desenvolvimento/SimuladorDeSistemaSolar/.husky/_/husky.sh"
+
+npx --no-install commitlint --edit ""

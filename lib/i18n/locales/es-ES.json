@@ -1,0 +1,13 @@
+{
+  "title": "Simulador del Sistema Solar Hablante",
+  "play": "Jugar",
+  "language": "Idioma",
+  "chat": "Chat",
+  "send": "Enviar",
+  "selectBody": "Seleccione un cuerpo celeste",
+  "info.distance": "Distancia media (km)",
+  "info.radius": "Radio (km)",
+  "info.mass": "Masa (kg)"
+}
+
+

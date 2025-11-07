@@ -1,0 +1,13 @@
+{
+  "title": "Simulador do Sistema Solar Falante",
+  "play": "Jogar",
+  "language": "Idioma",
+  "chat": "Chat",
+  "send": "Enviar",
+  "selectBody": "Seleccione um corpo celeste",
+  "info.distance": "Distância média (km)",
+  "info.radius": "Raio (km)",
+  "info.mass": "Massa (kg)"
+}
+
+

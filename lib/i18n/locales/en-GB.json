@@ -1,0 +1,13 @@
+{
+  "title": "Talking Solar System Simulator",
+  "play": "Play",
+  "language": "Language",
+  "chat": "Chat",
+  "send": "Send",
+  "selectBody": "Select a celestial body",
+  "info.distance": "Mean distance (km)",
+  "info.radius": "Radius (km)",
+  "info.mass": "Mass (kg)"
+}
+
+
