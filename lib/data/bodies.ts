@@ -9,6 +9,7 @@ export type Body = {
   radiusKm: number;
   massKg: number;
   color?: number;
+  textureUrl?: string;
 };
 
 export const bodies: Body[] = [
@@ -135,6 +136,7 @@ export const bodies: Body[] = [
     radiusKm: 69_911,
     massKg: 1.8982e27,
     color: 0xffcc66,
+    textureUrl: 'https://www.solarsystemscope.com/textures/download/2k_jupiter.jpg',
   },
   {
     id: 'europa',

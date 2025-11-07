@@ -18,7 +18,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "private": true,
   "dependencies": {
     "next": "^16.0.1",
@@ -31,6 +31,7 @@
     "@commitlint/config-conventional": "^20.0.0",
     "@types/node": "^24.10.0",
     "@types/react": "^19.2.2",
+    "@types/three": "^0.181.0",
     "eslint": "^9.39.1",
     "eslint-config-next": "^16.0.1",
     "eslint-config-prettier": "^10.1.8",

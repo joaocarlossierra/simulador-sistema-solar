@@ -1,1 +1,60 @@
+########################################
+# Git ignore para projeto Next.js/TypeScript
+# Mantém apenas arquivos necessários no repositório
+########################################
+
+# Node / Gerenciadores de pacotes
 node_modules
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Compilações / Saídas
+dist
+build
+out
+.out
+coverage
+coverage-final.json
+
+# Next.js
+.next
+.next/cache
+
+# TypeScript
+*.tsbuildinfo
+
+# Caches / Ferramentas
+.cache
+.npm
+.pnpm-store
+.turbo
+.eslintcache
+.stylelintcache
+
+# Vercel
+.vercel
+
+# Variáveis de ambiente
+.env*
+!.env.example
+
+# SO / Editores
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Arquivos temporários
+*.swp
+*.swo
+*.tmp
+
+# Outros (se usados)
+storybook-static

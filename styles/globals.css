@@ -18,6 +18,7 @@ body {
     'Segoe UI Emoji';
   background: #0b1020;
   color: #eef1f7;
+  overflow: hidden; /* evitar scroll global */
 }
 
 a {
