@@ -22,7 +22,7 @@ export default function SimuladorPage() {
   const { t, locale } = useI18n();
   const [selectedId, setSelectedId] = React.useState<string | undefined>(undefined);
   const [langOpen, setLangOpen] = React.useState(false);
-  const [planetScale, setPlanetScale] = React.useState(1); // 1x default
+  const [planetScale, setPlanetScale] = React.useState(3); // padrão aumentado
   const [clearAllSignal, setClearAllSignal] = React.useState(0);
   const [distanceScale, setDistanceScale] = React.useState(0.6); // 1.0 = base; <1 comprime
 
@@ -259,7 +259,7 @@ export default function SimuladorPage() {
             <input
               type="range"
               min={1}
-              max={3}
+              max={5}
               step={0.5}
               value={planetScale}
               onChange={(e) => setPlanetScale(parseFloat(e.target.value))}
@@ -315,13 +315,13 @@ export function usePlanetScaleEffect(
       if (type === 'planet') {
         const ratio = Math.max(0.1, radiusKm / EARTH_RADIUS_KM);
         let desired = PLANET_BASE * Math.pow(ratio, EXP) * planetScale;
-        if (sunBase) desired = Math.min(desired, sunBase * 0.35); // manter planeta << sol
+        if (sunBase) desired = Math.min(desired, sunBase * 0.6); // permitir planetas maiores, ainda < sol
         const k = Math.max(12, desired) / base;
         mesh.scale.setScalar(k);
       } else {
         const ratio = Math.max(0.1, radiusKm / MOON_RADIUS_KM);
         let desired = MOON_BASE * Math.pow(ratio, EXP) * planetScale;
-        if (sunBase) desired = Math.min(desired, sunBase * 0.2); // luas ainda menores
+        if (sunBase) desired = Math.min(desired, sunBase * 0.3); // luas um pouco maiores
         const k = Math.max(12, desired) / base;
         mesh.scale.setScalar(k);
       }
