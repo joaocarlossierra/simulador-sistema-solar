@@ -25,6 +25,28 @@ export default function SimuladorPage() {
   const [planetScale, setPlanetScale] = React.useState(1); // 1x default
   const [clearAllSignal, setClearAllSignal] = React.useState(0);
 
+  // Constantes utilizadas para cálculo de raio visual
+  const EARTH_RADIUS_KM = 6371;
+  const MOON_RADIUS_KM = 1737;
+  const EXP = 0.6; // comprimir variação mantendo proporções
+  const STAR_BASE = 1200; // px
+  const PLANET_BASE = 200; // px
+  const MOON_BASE = 120; // px
+
+  // Ref para manter referência aos objetos renderizados
+  const objectsRef = React.useRef<RenderItem[]>([]);
+
+  // Efeito para reescalar planetas/luas quando o slider muda
+  usePlanetScaleEffect(
+    planetScale,
+    objectsRef,
+    EARTH_RADIUS_KM,
+    MOON_RADIUS_KM,
+    EXP,
+    PLANET_BASE,
+    MOON_BASE,
+  );
+
   React.useEffect(() => {
     if (!mountRef.current) return;
 
@@ -55,15 +77,9 @@ export default function SimuladorPage() {
     controls.enableZoom = true;
     renderer.domElement.style.touchAction = 'none';
 
-    const objects: RenderItem[] = [];
+    const objects: RenderItem[] = objectsRef.current;
 
     const SCALE_DISTANCE = 1e-5; // distâncias ampliadas
-    const EARTH_RADIUS_KM = 6371;
-    const MOON_RADIUS_KM = 1737;
-    const EXP = 0.6; // comprimir variação mantendo proporções
-    const STAR_BASE = 1200; // px
-    const PLANET_BASE = 200; // px
-    const MOON_BASE = 120; // px
 
     // Helper to create a sphere for a body
     function createBodySphere(body: Body, parent?: THREE.Object3D) {
@@ -89,6 +105,10 @@ export default function SimuladorPage() {
               metalness: 0,
             });
       const mesh = new THREE.Mesh(geometry, material);
+      // Guardar raio base para reescalar dinamicamente
+      (mesh as any).userData.baseRadius = Math.max(12, rPx);
+      (mesh as any).userData.bodyType = body.type;
+      (mesh as any).userData.radiusKm = body.radiusKm;
       (parent ?? scene).add(mesh);
 
       const item: RenderItem = { mesh, body, parent };
@@ -241,4 +261,45 @@ export default function SimuladorPage() {
       </div>
     </>
   );
+}
+
+// Ajuste dinâmico da escala dos corpos (planetas e luas)
+// Nota: usamos um efeito separado para não recriar a cena inteira
+// quando apenas a escala muda.
+export function usePlanetScaleEffect(
+  planetScale: number,
+  objectsRef: React.MutableRefObject<RenderItem[]>,
+  EARTH_RADIUS_KM: number,
+  MOON_RADIUS_KM: number,
+  EXP: number,
+  PLANET_BASE: number,
+  MOON_BASE: number,
+) {
+  React.useEffect(() => {
+    const items = objectsRef.current;
+    for (const item of items) {
+      const mesh = item.mesh as any;
+      const base = mesh?.userData?.baseRadius as number | undefined;
+      if (!base) continue;
+      const type = mesh?.userData?.bodyType as Body['type'];
+      const radiusKm = mesh?.userData?.radiusKm as number | undefined;
+      if (!radiusKm) continue;
+      if (type === 'star') {
+        // estrela não escala pelo slider (mantém proporção)
+        mesh.scale.setScalar(1);
+        continue;
+      }
+      if (type === 'planet') {
+        const ratio = Math.max(0.1, radiusKm / EARTH_RADIUS_KM);
+        const desired = PLANET_BASE * Math.pow(ratio, EXP) * planetScale;
+        const k = Math.max(12, desired) / base;
+        mesh.scale.setScalar(k);
+      } else {
+        const ratio = Math.max(0.1, radiusKm / MOON_RADIUS_KM);
+        const desired = MOON_BASE * Math.pow(ratio, EXP) * planetScale;
+        const k = Math.max(12, desired) / base;
+        mesh.scale.setScalar(k);
+      }
+    }
+  }, [planetScale, objectsRef, EARTH_RADIUS_KM, MOON_RADIUS_KM, EXP, PLANET_BASE, MOON_BASE]);
 }
