@@ -1,1 +1,6 @@
-npm run lint && npm run format:check
+#!/usr/bin/env sh
+. "$(dirname "$0")/_/husky.sh"
+
+cd "$(git rev-parse --show-toplevel)"
+
+npm run format:check && npm run lint
