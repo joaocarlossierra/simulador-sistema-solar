@@ -9,9 +9,10 @@ type ChatPanelProps = {
   bodyId?: string;
   onChangeBody?: (id: string) => void;
   clearSignal?: number;
+  onClearAll?: () => void;
 };
 
-export function ChatPanel({ bodyId, onChangeBody, clearSignal }: ChatPanelProps) {
+export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: ChatPanelProps) {
   const { t, locale } = useI18n();
   const [messages, setMessages] = React.useState<Message[]>([]);
   const [input, setInput] = React.useState('');
@@ -143,6 +144,9 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal }: ChatPanelProps)
         </select>
         <Button variant="secondary" onClick={onClear} disabled={!bodyId || loading}>
           {t('clear') || 'Limpar'}
+        </Button>
+        <Button variant="secondary" onClick={() => onClearAll && onClearAll()} disabled={loading}>
+          Nova conversa
         </Button>
       </div>
       <div style={{ flex: 1, overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 8 }}>
