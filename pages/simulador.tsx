@@ -74,6 +74,28 @@ export default function SimuladorPage() {
     const ambient = new THREE.AmbientLight(0xffffff, 0.3);
     scene.add(ambient);
 
+    // Fundo estrelado
+    const starCount = 3500;
+    const radius = 5e7; // bem além das órbitas escaladas
+    const positions = new Float32Array(starCount * 3);
+    for (let i = 0; i < starCount; i++) {
+      // distribuição aproximadamente esférica
+      const r = radius * (0.7 + Math.random() * 0.3);
+      const theta = Math.acos(2 * Math.random() - 1);
+      const phi = 2 * Math.PI * Math.random();
+      const x = r * Math.sin(theta) * Math.cos(phi);
+      const y = r * Math.sin(theta) * Math.sin(phi);
+      const z = r * Math.cos(theta);
+      positions[i * 3] = x;
+      positions[i * 3 + 1] = y;
+      positions[i * 3 + 2] = z;
+    }
+    const starsGeometry = new THREE.BufferGeometry();
+    starsGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+    const starsMaterial = new THREE.PointsMaterial({ color: 0xffffff, size: 12, sizeAttenuation: true, transparent: true, opacity: 0.8 });
+    const starField = new THREE.Points(starsGeometry, starsMaterial);
+    scene.add(starField);
+
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
     controls.dampingFactor = 0.05;
@@ -221,6 +243,10 @@ export default function SimuladorPage() {
       renderer.domElement.removeEventListener('click', onClick);
       mountRef.current?.removeChild(renderer.domElement);
       controls.dispose();
+      // limpar estrelas
+      scene.remove(starField);
+      starsGeometry.dispose();
+      starsMaterial.dispose();
       renderer.dispose();
     };
   }, []);
