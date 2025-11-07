@@ -22,6 +22,7 @@ export default function SimuladorPage() {
   const { t, locale } = useI18n();
   const [selectedId, setSelectedId] = React.useState<string | undefined>(undefined);
   const [langOpen, setLangOpen] = React.useState(false);
+  const [settingsOpen, setSettingsOpen] = React.useState(false);
   const [planetScale, setPlanetScale] = React.useState(3); // padrão aumentado
   const [clearAllSignal, setClearAllSignal] = React.useState(0);
   const [distanceScale, setDistanceScale] = React.useState(0.6); // 1.0 = base; <1 comprime
@@ -259,40 +260,7 @@ export default function SimuladorPage() {
       <div className="sim-layout">
         <div ref={mountRef} className="sim-canvas" />
         <div className="sim-sidebar">
-          <div className="row" style={{ justifyContent: 'flex-end' }}>
-            <Button variant="secondary" onClick={() => setClearAllSignal((n) => n + 1)}>
-              Nova conversa
-            </Button>
-            <Button variant="secondary" onClick={() => setLangOpen(true)} aria-label={t('language')}>
-              {getLocaleFlag(locale)}
-            </Button>
-          </div>
-          <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <label style={{ whiteSpace: 'nowrap' }}>Distância orbital</label>
-            <input
-              type="range"
-              min={0.2}
-              max={2}
-              step={0.1}
-              value={distanceScale}
-              onChange={(e) => setDistanceScale(parseFloat(e.target.value))}
-              style={{ flex: 1 }}
-            />
-            <span style={{ width: 48, textAlign: 'right' }}>{distanceScale.toFixed(1)}x</span>
-          </div>
-          <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <label style={{ whiteSpace: 'nowrap' }}>Escala dos planetas</label>
-            <input
-              type="range"
-              min={1}
-              max={5}
-              step={0.5}
-              value={planetScale}
-              onChange={(e) => setPlanetScale(parseFloat(e.target.value))}
-              style={{ flex: 1 }}
-            />
-            <span style={{ width: 48, textAlign: 'right' }}>{planetScale.toFixed(1)}x</span>
-          </div>
+          {/* Controles de topo foram movidos para overlay fixo (esquerda) e modal */}
           <InfoPanel body={selectedBody} />
           <div style={{ display: 'flex', flexDirection: 'column', minHeight: 0 }}>
             <h3 style={{ marginTop: 0 }}>{t('chat')}</h3>
@@ -301,11 +269,50 @@ export default function SimuladorPage() {
                 bodyId={selectedId}
                 clearSignal={clearAllSignal}
                 onChangeBody={(id) => setSelectedId(id)}
+                onClearAll={() => setClearAllSignal((n) => n + 1)}
               />
             </div>
           </div>
         </div>
       </div>
+      {/* Overlay canto superior esquerdo: bandeira e engrenagem */}
+      <div style={{ position: 'fixed', top: 12, left: 12, zIndex: 2000, display: 'flex', gap: 8 }}>
+        <Button variant="secondary" onClick={() => setLangOpen(true)} aria-label={t('language')}>
+          {getLocaleFlag(locale)}
+        </Button>
+        <Button variant="secondary" onClick={() => setSettingsOpen(true)} aria-label="Configurações">
+          ⚙️
+        </Button>
+      </div>
+      {/* Modal de configurações: distância e escala */}
+      <Modal open={settingsOpen} onClose={() => setSettingsOpen(false)} title="Configurações">
+        <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
+          <label style={{ whiteSpace: 'nowrap' }}>Distância orbital</label>
+          <input
+            type="range"
+            min={0.2}
+            max={3}
+            step={0.1}
+            value={distanceScale}
+            onChange={(e) => setDistanceScale(parseFloat(e.target.value))}
+            style={{ flex: 1 }}
+          />
+          <span style={{ width: 48, textAlign: 'right' }}>{distanceScale.toFixed(1)}x</span>
+        </div>
+        <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <label style={{ whiteSpace: 'nowrap' }}>Escala dos planetas</label>
+          <input
+            type="range"
+            min={1}
+            max={10}
+            step={0.5}
+            value={planetScale}
+            onChange={(e) => setPlanetScale(parseFloat(e.target.value))}
+            style={{ flex: 1 }}
+          />
+          <span style={{ width: 48, textAlign: 'right' }}>{planetScale.toFixed(1)}x</span>
+        </div>
+      </Modal>
     </>
   );
 }
@@ -340,14 +347,12 @@ export function usePlanetScaleEffect(
       }
       if (type === 'planet') {
         const ratio = Math.max(0.1, radiusKm / EARTH_RADIUS_KM);
-        let desired = PLANET_BASE * Math.pow(ratio, EXP) * planetScale;
-        if (sunBase) desired = Math.min(desired, sunBase * 0.6); // permitir planetas maiores, ainda < sol
+        const desired = PLANET_BASE * Math.pow(ratio, EXP) * planetScale;
         const k = Math.max(12, desired) / base;
         mesh.scale.setScalar(k);
       } else {
         const ratio = Math.max(0.1, radiusKm / MOON_RADIUS_KM);
-        let desired = MOON_BASE * Math.pow(ratio, EXP) * planetScale;
-        if (sunBase) desired = Math.min(desired, sunBase * 0.3); // luas um pouco maiores
+        const desired = MOON_BASE * Math.pow(ratio, EXP) * planetScale;
         const k = Math.max(12, desired) / base;
         mesh.scale.setScalar(k);
       }
