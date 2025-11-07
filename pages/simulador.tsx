@@ -24,6 +24,7 @@ export default function SimuladorPage() {
   const [langOpen, setLangOpen] = React.useState(false);
   const [planetScale, setPlanetScale] = React.useState(1); // 1x default
   const [clearAllSignal, setClearAllSignal] = React.useState(0);
+  const [distanceScale, setDistanceScale] = React.useState(0.6); // 1.0 = base; <1 comprime
 
   // Constantes utilizadas para cálculo de raio visual
   const EARTH_RADIUS_KM = 6371;
@@ -35,6 +36,11 @@ export default function SimuladorPage() {
 
   // Ref para manter referência aos objetos renderizados
   const objectsRef = React.useRef<RenderItem[]>([]);
+  const distanceScaleRef = React.useRef<number>(distanceScale);
+
+  React.useEffect(() => {
+    distanceScaleRef.current = distanceScale;
+  }, [distanceScale]);
 
   // Efeito para reescalar planetas/luas quando o slider muda
   usePlanetScaleEffect(
@@ -77,9 +83,11 @@ export default function SimuladorPage() {
     controls.enableZoom = true;
     renderer.domElement.style.touchAction = 'none';
 
+    // reset da coleção de objetos ao (re)montar cena
+    objectsRef.current = [];
     const objects: RenderItem[] = objectsRef.current;
 
-    const SCALE_DISTANCE = 1e-5; // distâncias ampliadas
+    const SCALE_DISTANCE_BASE = 1e-5; // base de distâncias (ajustada por distanceScaleRef)
 
     // Helper to create a sphere for a body
     function createBodySphere(body: Body, parent?: THREE.Object3D) {
@@ -199,7 +207,7 @@ export default function SimuladorPage() {
           typeof item.body.meanDistanceKm === 'number'
         ) {
           item.angle += item.speed;
-          const r = item.body.meanDistanceKm * SCALE_DISTANCE;
+          const r = item.body.meanDistanceKm * SCALE_DISTANCE_BASE * distanceScaleRef.current;
           item.mesh.position.set(Math.cos(item.angle) * r, 0, Math.sin(item.angle) * r);
         }
       }
@@ -234,12 +242,25 @@ export default function SimuladorPage() {
             </Button>
           </div>
           <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <label style={{ whiteSpace: 'nowrap' }}>Distância orbital</label>
+            <input
+              type="range"
+              min={0.2}
+              max={2}
+              step={0.1}
+              value={distanceScale}
+              onChange={(e) => setDistanceScale(parseFloat(e.target.value))}
+              style={{ flex: 1 }}
+            />
+            <span style={{ width: 48, textAlign: 'right' }}>{distanceScale.toFixed(1)}x</span>
+          </div>
+          <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <label style={{ whiteSpace: 'nowrap' }}>Escala dos planetas</label>
             <input
               type="range"
-              min={0.5}
+              min={1}
               max={3}
-              step={0.1}
+              step={0.5}
               value={planetScale}
               onChange={(e) => setPlanetScale(parseFloat(e.target.value))}
               style={{ flex: 1 }}
@@ -277,6 +298,8 @@ export function usePlanetScaleEffect(
 ) {
   React.useEffect(() => {
     const items = objectsRef.current;
+    const sunMesh = items.find((i) => i.body.type === 'star')?.mesh as any;
+    const sunBase = sunMesh?.userData?.baseRadius as number | undefined;
     for (const item of items) {
       const mesh = item.mesh as any;
       const base = mesh?.userData?.baseRadius as number | undefined;
@@ -291,12 +314,14 @@ export function usePlanetScaleEffect(
       }
       if (type === 'planet') {
         const ratio = Math.max(0.1, radiusKm / EARTH_RADIUS_KM);
-        const desired = PLANET_BASE * Math.pow(ratio, EXP) * planetScale;
+        let desired = PLANET_BASE * Math.pow(ratio, EXP) * planetScale;
+        if (sunBase) desired = Math.min(desired, sunBase * 0.35); // manter planeta << sol
         const k = Math.max(12, desired) / base;
         mesh.scale.setScalar(k);
       } else {
         const ratio = Math.max(0.1, radiusKm / MOON_RADIUS_KM);
-        const desired = MOON_BASE * Math.pow(ratio, EXP) * planetScale;
+        let desired = MOON_BASE * Math.pow(ratio, EXP) * planetScale;
+        if (sunBase) desired = Math.min(desired, sunBase * 0.2); // luas ainda menores
         const k = Math.max(12, desired) / base;
         mesh.scale.setScalar(k);
       }
