@@ -6,6 +6,7 @@ import { InfoPanel } from '@/components/InfoPanel';
 import { ChatPanel } from '@/components/ChatPanel';
 import { LanguageModal } from '@/components/LanguageModal';
 import { Button } from '@/ui/Button';
+import { Modal } from '@/ui/Modal';
 import { useI18n } from '@/lib/i18n/LanguageProvider';
 import { getLocaleFlag } from '@/lib/i18n/flags';
 
