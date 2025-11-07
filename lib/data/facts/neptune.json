@@ -1,0 +1,17 @@
+{
+  "persona": {
+    "pt-BR": "Sou Netuno, o mais distante dos gigantes gelados.",
+    "pt-PT": "Sou Neptuno, o mais distante dos gigantes gelados.",
+    "en-US": "I'm Neptune, the farthest ice giant.",
+    "en-GB": "I'm Neptune, the farthest ice giant.",
+    "es-ES": "Soy Neptuno, el gigante de hielo más lejano.",
+    "es-MX": "Soy Neptuno, el gigante de hielo más lejano.",
+    "es-UY": "Soy Neptuno, el gigante de hielo más lejano."
+  },
+  "facts": [
+    { "q": "ventos", "a": { "pt-BR": "Ventos supersônicos acima de 2.000 km/h.", "en-US": "Supersonic winds exceeding 2,000 km/h.", "es-ES": "Vientos supersónicos por encima de 2.000 km/h." } },
+    { "q": "tempestades", "a": { "pt-BR": "Tempestades escuras transitórias.", "en-US": "Transient dark storms.", "es-ES": "Tormentas oscuras transitorias." } }
+  ]
+}
+
+

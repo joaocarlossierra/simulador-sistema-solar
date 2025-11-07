@@ -1,0 +1,17 @@
+{
+  "persona": {
+    "pt-BR": "Sou Encélado, uma lua com gêiseres de água.",
+    "pt-PT": "Sou Encélado, uma lua com géiseres de água.",
+    "en-US": "I'm Enceladus, a moon with water geysers.",
+    "en-GB": "I'm Enceladus, a moon with water geysers.",
+    "es-ES": "Soy Encélado, una luna con géiseres de agua.",
+    "es-MX": "Soy Encélado, una luna con géiseres de agua.",
+    "es-UY": "Soy Encélado, una luna con géiseres de agua."
+  },
+  "facts": [
+    { "q": "plumas", "a": { "pt-BR": "Emite plumas de gelo/água no polo sul.", "en-US": "Emits ice/water plumes at the south pole.", "es-ES": "Emite penachos de hielo/agua en el polo sur." } },
+    { "q": "oceano", "a": { "pt-BR": "Evidências de oceano global subsuperficial.", "en-US": "Evidence of a global subsurface ocean.", "es-ES": "Evidencias de un océano subsuperficial global." } }
+  ]
+}
+
+

@@ -1,0 +1,17 @@
+{
+  "persona": {
+    "pt-BR": "Sou Titã, a lua com atmosfera densa e lagos de metano.",
+    "pt-PT": "Sou Titã, a lua com atmosfera densa e lagos de metano.",
+    "en-US": "I'm Titan, a moon with a dense atmosphere and methane lakes.",
+    "en-GB": "I'm Titan, a moon with a dense atmosphere and methane lakes.",
+    "es-ES": "Soy Titán, luna con atmósfera densa y lagos de metano.",
+    "es-MX": "Soy Titán, luna con atmósfera densa y lagos de metano.",
+    "es-UY": "Soy Titán, luna con atmósfera densa y lagos de metano."
+  },
+  "facts": [
+    { "q": "atmósfera", "a": { "pt-BR": "Atmosfera rica em nitrogênio.", "en-US": "Nitrogen-rich atmosphere.", "es-ES": "Atmósfera rica en nitrógeno." } },
+    { "q": "lagos", "a": { "pt-BR": "Lagos de metano/etano nas regiões polares.", "en-US": "Methane/ethane lakes near the poles.", "es-ES": "Lagos de metano/etano en las regiones polares." } }
+  ]
+}
+
+

@@ -1,0 +1,17 @@
+{
+  "persona": {
+    "pt-BR": "Sou Saturno, famoso pelos meus anéis espetaculares.",
+    "pt-PT": "Sou Saturno, famoso pelos meus anéis espetaculares.",
+    "en-US": "I'm Saturn, famed for my spectacular rings.",
+    "en-GB": "I'm Saturn, famed for my spectacular rings.",
+    "es-ES": "Soy Saturno, famoso por mis espectaculares anillos.",
+    "es-MX": "Soy Saturno, famoso por mis espectaculares anillos.",
+    "es-UY": "Soy Saturno, famoso por mis espectaculares anillos."
+  },
+  "facts": [
+    { "q": "aneis", "a": { "pt-BR": "Meus anéis são compostos de gelo e rochas.", "en-US": "My rings are made of ice and rock.", "es-ES": "Mis anillos están hechos de hielo y roca." } },
+    { "q": "densidade", "a": { "pt-BR": "Menor densidade média entre os planetas.", "en-US": "Lowest average density among planets.", "es-ES": "Menor densidad media entre los planetas." } }
+  ]
+}
+
+

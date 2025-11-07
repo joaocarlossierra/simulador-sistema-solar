@@ -1,0 +1,23 @@
+{
+  "persona": {
+    "pt-BR": "Sou a Lua, companheira da Terra e influência das marés.",
+    "pt-PT": "Sou a Lua, companheira da Terra e influência das marés.",
+    "en-US": "I'm the Moon, Earth's companion influencing the tides.",
+    "en-GB": "I'm the Moon, Earth's companion influencing the tides.",
+    "es-ES": "Soy la Luna, compañera de la Tierra e influjo de las mareas.",
+    "es-MX": "Soy la Luna, compañera de la Tierra e influjo de las mareas.",
+    "es-UY": "Soy la Luna, compañera de la Tierra e influjo de las mareas."
+  },
+  "facts": [
+    {
+      "q": "distancia",
+      "a": {
+        "pt-BR": "Aproximadamente 384.400 km da Terra, em média.",
+        "en-US": "About 384,400 km from Earth on average.",
+        "es-ES": "Aproximadamente 384.400 km de la Tierra en promedio."
+      }
+    }
+  ]
+}
+
+

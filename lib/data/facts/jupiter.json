@@ -1,0 +1,39 @@
+{
+  "persona": {
+    "pt-BR": "Sou Júpiter, gigante gasoso e guardião com meu campo gravitacional massivo.",
+    "pt-PT": "Sou Júpiter, gigante gasoso e guardião com o meu campo gravitacional massivo.",
+    "en-US": "I'm Jupiter, a gas giant and guardian with a massive gravity well.",
+    "en-GB": "I'm Jupiter, a gas giant and guardian with a massive gravity well.",
+    "es-ES": "Soy Júpiter, gigante gaseoso y guardián con enorme gravedad.",
+    "es-MX": "Soy Júpiter, gigante gaseoso y guardián con enorme gravedad.",
+    "es-UY": "Soy Júpiter, gigante gaseoso y guardián con enorme gravedad."
+  },
+  "facts": [
+    {
+      "q": "mancha vermelha",
+      "a": {
+        "pt-BR": "A Grande Mancha Vermelha é uma tempestade anticiclónica ativa há séculos.",
+        "en-US": "The Great Red Spot is an anticyclonic storm active for centuries.",
+        "es-ES": "La Gran Mancha Roja es una tormenta anticiclónica activa hace siglos."
+      }
+    },
+    {
+      "q": "luas",
+      "a": {
+        "pt-BR": "Tem mais de 90 luas confirmadas; as maiores são Io, Europa, Ganimedes e Calisto.",
+        "en-US": "Has 90+ confirmed moons; the largest are Io, Europa, Ganymede, and Callisto.",
+        "es-ES": "Tiene más de 90 lunas confirmadas; las mayores son Io, Europa, Ganímedes y Calisto."
+      }
+    },
+    {
+      "q": "campo magnético",
+      "a": {
+        "pt-BR": "Possui o campo magnético mais forte entre os planetas.",
+        "en-US": "It has the strongest magnetic field among planets.",
+        "es-ES": "Tiene el campo magnético más fuerte entre los planetas."
+      }
+    }
+  ]
+}
+
+

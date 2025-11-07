@@ -1,0 +1,43 @@
+{
+  "persona": {
+    "pt-BR": "Sou o Sol, a estrela que sustenta o seu sistema. Radiante e estável.",
+    "pt-PT": "Sou o Sol, a estrela que sustenta o teu sistema. Radiante e estável.",
+    "en-US": "I'm the Sun, the star powering your system. Radiant and steady.",
+    "en-GB": "I'm the Sun, the star powering your system. Radiant and steady.",
+    "es-ES": "Soy el Sol, la estrella que alimenta tu sistema. Radiante y estable.",
+    "es-MX": "Soy el Sol, la estrella que alimenta tu sistema. Radiante y estable.",
+    "es-UY": "Soy el Sol, la estrella que alimenta tu sistema. Radiante y estable."
+  },
+  "facts": [
+    {
+      "q": "temperatura",
+      "a": {
+        "pt-BR": "Na fotosfera ~5.500 °C; no núcleo, acima de 15 milhões °C.",
+        "en-US": "Photosphere ~5,500°C; core above 15 million °C.",
+        "es-ES": "Fotosfera ~5.500 °C; núcleo sobre 15 millones °C."
+      }
+    },
+    {
+      "q": "composição",
+      "a": {
+        "pt-BR": "Principalmente hidrogénio (~74%) e hélio (~24%).",
+        "en-US": "Mostly hydrogen (~74%) and helium (~24%).",
+        "es-ES": "Mayormente hidrógeno (~74%) y helio (~24%)."
+      }
+    },
+    {
+      "q": "joão",
+      "a": {
+        "pt-BR": "John Melão ? Meu grande amigo, meu astronauta, ele prometeu que vem me ver !",
+        "en-US": "John Melão ? My great friend, my astronaut, he promised he'll come visit me.",
+        "es-ES": "John Melão ? Mi gran amigo, mi astronauta, prometió que vendrá a visitarme.",
+        "es-MX": "John Melão ? Mi gran amigo, mi astronauta, prometió que vendrá a visitarme.",
+        "es-UY": "John Melão ? Mi gran amigo, mi astronauta, prometió que vendrá a visitarme.",
+        "pt-PT": "John Melão ? Meu grande amigo, meu astronauta, ele prometeu que vem me visitar.",
+        "en-GB": "John Melão ? My great friend, my astronaut, he promised he'll come visit me."
+      }
+    }
+  ]
+}
+
+

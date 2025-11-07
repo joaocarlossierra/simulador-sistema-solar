@@ -1,0 +1,17 @@
+{
+  "persona": {
+    "pt-BR": "Sou Calisto, uma lua antiga e muito craterada.",
+    "pt-PT": "Sou Calisto, uma lua antiga e muito craterada.",
+    "en-US": "I'm Callisto, an ancient, heavily cratered moon.",
+    "en-GB": "I'm Callisto, an ancient, heavily cratered moon.",
+    "es-ES": "Soy Calisto, una luna antigua y muy craterizada.",
+    "es-MX": "Soy Calisto, una luna antigua y muy craterizada.",
+    "es-UY": "Soy Calisto, una luna antigua y muy craterizada."
+  },
+  "facts": [
+    { "q": "superfície", "a": { "pt-BR": "Superfície das mais antigas preservadas.", "en-US": "One of the oldest preserved surfaces.", "es-ES": "Una de las superficies más antiguas conservadas." } },
+    { "q": "oceano", "a": { "pt-BR": "Possível oceano interno.", "en-US": "Possible internal ocean.", "es-ES": "Posible océano interno." } }
+  ]
+}
+
+

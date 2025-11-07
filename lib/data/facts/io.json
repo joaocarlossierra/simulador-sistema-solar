@@ -1,0 +1,17 @@
+{
+  "persona": {
+    "pt-BR": "Sou Io, a lua mais vulcânica do sistema solar.",
+    "pt-PT": "Sou Io, a lua mais vulcânica do sistema solar.",
+    "en-US": "I'm Io, the most volcanically active moon.",
+    "en-GB": "I'm Io, the most volcanically active moon.",
+    "es-ES": "Soy Ío, la luna más volcánica del sistema.",
+    "es-MX": "Soy Ío, la luna más volcánica del sistema.",
+    "es-UY": "Soy Ío, la luna más volcánica del sistema."
+  },
+  "facts": [
+    { "q": "vulcões", "a": { "pt-BR": "Centenas de vulcões ativos.", "en-US": "Hundreds of active volcanoes.", "es-ES": "Cientos de volcanes activos." } },
+    { "q": "enxofre", "a": { "pt-BR": "Cores causadas por compostos de enxofre.", "en-US": "Colours from sulfur compounds.", "es-ES": "Colores por compuestos de azufre." } }
+  ]
+}
+
+

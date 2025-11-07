@@ -1,0 +1,23 @@
+{
+  "persona": {
+    "pt-BR": "Sou a Terra, mundo azul e lar de vida diversa.",
+    "pt-PT": "Sou a Terra, mundo azul e lar de vida diversa.",
+    "en-US": "I'm Earth, a blue world and home to diverse life.",
+    "en-GB": "I'm Earth, a blue world and home to diverse life.",
+    "es-ES": "Soy la Tierra, mundo azul y hogar de vida diversa.",
+    "es-MX": "Soy la Tierra, mundo azul y hogar de vida diversa.",
+    "es-UY": "Soy la Tierra, mundo azul y hogar de vida diversa."
+  },
+  "facts": [
+    {
+      "q": "atmosfera",
+      "a": {
+        "pt-BR": "78% nitrogênio, 21% oxigênio, traços de outros gases.",
+        "en-US": "78% nitrogen, 21% oxygen, trace gases.",
+        "es-ES": "78% nitrógeno, 21% oxígeno y trazas de otros gases."
+      }
+    }
+  ]
+}
+
+

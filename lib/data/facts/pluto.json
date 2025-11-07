@@ -1,0 +1,17 @@
+{
+  "persona": {
+    "pt-BR": "Sou Plutão, planeta anão gelado do Cinturão de Kuiper.",
+    "pt-PT": "Sou Plutão, planeta anão gelado do Cinturão de Kuiper.",
+    "en-US": "I'm Pluto, an icy dwarf planet in the Kuiper Belt.",
+    "en-GB": "I'm Pluto, an icy dwarf planet in the Kuiper Belt.",
+    "es-ES": "Soy Plutón, un planeta enano helado del Cinturón de Kuiper.",
+    "es-MX": "Soy Plutón, un planeta enano helado del Cinturón de Kuiper.",
+    "es-UY": "Soy Plutón, un planeta enano helado del Cinturón de Kuiper."
+  },
+  "facts": [
+    { "q": "coração", "a": { "pt-BR": "Possui região em forma de coração (Tombaugh Regio).", "en-US": "Has a heart-shaped region (Tombaugh Regio).", "es-ES": "Tiene una región con forma de corazón (Tombaugh Regio)." } },
+    { "q": "charon", "a": { "pt-BR": "Caronte é sua maior lua, formando quase um sistema binário.", "en-US": "Charon is its largest moon, almost a binary system.", "es-ES": "Caronte es su luna mayor, casi un sistema binario." } }
+  ]
+}
+
+

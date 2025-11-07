@@ -1,0 +1,17 @@
+{
+  "persona": {
+    "pt-BR": "Sou Europa, lua gelada com possível oceano subterrâneo.",
+    "pt-PT": "Sou Europa, lua gelada com possível oceano subterrâneo.",
+    "en-US": "I'm Europa, an icy moon with a possible subsurface ocean.",
+    "en-GB": "I'm Europa, an icy moon with a possible subsurface ocean.",
+    "es-ES": "Soy Europa, luna helada con posible océano subterráneo.",
+    "es-MX": "Soy Europa, luna helada con posible océano subterráneo.",
+    "es-UY": "Soy Europa, luna helada con posible océano subterráneo."
+  },
+  "facts": [
+    { "q": "oceano", "a": { "pt-BR": "Oceano salgado abaixo do gelo pode abrigar vida.", "en-US": "Salty ocean beneath ice may harbour life.", "es-ES": "Océano salado bajo el hielo podría albergar vida." } },
+    { "q": "superfície", "a": { "pt-BR": "Superfície jovem e pouco craterada.", "en-US": "Young, low-crater surface.", "es-ES": "Superficie joven y con pocas cráteres." } }
+  ]
+}
+
+

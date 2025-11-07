@@ -1,24 +1,13 @@
-# Changelog
+# Notas de versão
 
-All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
+Aqui você encontra um resumo claro e direto sobre as novidades do Simulador de Sistema Solar. Tudo em linguagem simples, sem jargões técnicos.
 
-## 0.1.0 (2025-11-07)
+## 1.0.0 — 2025-11-07
 
+- Novo: Simulador 3D do Sistema Solar com visualização dos principais corpos celestes.
+- Novo: Painéis de informação, menu e janelas modais para facilitar a navegação.
+- Novo: Chat integrado (com respostas simuladas) para tirar dúvidas sobre o simulador.
+- Novo: Suporte a idiomas — Português (Brasil e Portugal), Inglês (EUA e Reino Unido) e Espanhol (Espanha, México e Uruguai).
+- Experiência: Carregamento rápido e navegação fluida.
 
-### Features
-
-* **api:** add chat endpoint with mock AI provider 4618336
-* **i18n:** add LanguageProvider and 7 locales a7893ff
-* scaffold app, tooling and configs (Next.js, TS, ESLint/Prettier, Husky, commitlint, standard-version) 8d8e9fe
-* **simulator:** add Three.js scene and celestial bodies data 31d2b4d
-* **ui:** add Menu, LanguageModal, InfoPanel, ChatPanel 91576c2
-
-## 1.0.0 (2025-11-07)
-
-### Features
-
-- **api:** add chat endpoint with mock AI provider 4618336
-- **i18n:** add LanguageProvider and 7 locales a7893ff
-- scaffold app, tooling and configs (Next.js, TS, ESLint/Prettier, Husky, commitlint, standard-version) 8d8e9fe
-- **simulator:** add Three.js scene and celestial bodies data 31d2b4d
-- **ui:** add Menu, LanguageModal, InfoPanel, ChatPanel 91576c2
+Observação: Esta é a primeira versão pública. Envie seu feedback para ajudarmos a melhorar! 
