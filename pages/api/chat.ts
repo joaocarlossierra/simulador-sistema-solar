@@ -7,14 +7,24 @@ import { streamOpenAI } from '@/lib/ai/providers/OpenAIProvider';
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   // SSE via GET
   if (req.method === 'GET') {
-    const { bodyId, message, locale } = req.query as {
+    const { bodyId, message, locale, history } = req.query as {
       bodyId?: string;
       message?: string;
       locale?: string;
+      history?: string;
     };
     if (!bodyId || !message || !locale) {
       res.status(400).end('Missing params');
       return;
+    }
+
+    let parsedHistory: Array<{ role: 'user' | 'assistant'; text: string }> | undefined;
+    if (history) {
+      try {
+        parsedHistory = JSON.parse(decodeURIComponent(history));
+      } catch {
+        parsedHistory = undefined;
+      }
     }
     res.writeHead(200, {
       'Content-Type': 'text/event-stream',
@@ -55,11 +65,23 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       }
 
       if (!sent) {
+        // Carregar facts para contexto
+        let factsData: any = undefined;
+        if (body) {
+          try {
+            factsData = (await import(`@/lib/data/facts/${body.id}.json`)).default;
+          } catch {
+            factsData = undefined;
+          }
+        }
+
         await streamOpenAI(
           message,
           locale,
           body ? Object.values(body.name)[0] : 'body',
-          undefined,
+          parsedHistory,
+          body,
+          factsData,
           send,
         );
       }

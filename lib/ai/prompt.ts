@@ -2,11 +2,24 @@ import type { Locale } from '@/lib/i18n/I18nTypes';
 
 export type PersonaFacts = {
   persona: Record<Locale, string>;
-  facts: Array<{ q: string; a: Record<string, string> }>;
+  facts: Array<{ q: string; aliases?: string[]; a: Record<string, string> }>;
 };
 
 function locFor(locale: string, dict?: Record<string, string>) {
   return (dict && (dict[locale] || dict['en-US'])) || '';
+}
+
+/**
+ * Remove acentos e caracteres especiais para normalização de texto
+ */
+function normalizeText(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '') // Remove acentos
+    .replace(/[^\w\s]/g, ' ') // Remove pontuação
+    .replace(/\s+/g, ' ') // Normaliza espaços
+    .trim();
 }
 
 export function matchFactsReply(
@@ -14,8 +27,27 @@ export function matchFactsReply(
   locale: string,
   data?: PersonaFacts,
 ): string | null {
-  const msgLower = userMessage.toLowerCase();
-  const match = data?.facts?.find((f) => msgLower.includes(f.q.toLowerCase()));
+  const normalizedMsg = normalizeText(userMessage);
+
+  const match = data?.facts?.find((f) => {
+    const normalizedQ = normalizeText(f.q);
+
+    // Verifica match na pergunta principal
+    if (normalizedMsg.includes(normalizedQ) || normalizedQ.includes(normalizedMsg)) {
+      return true;
+    }
+
+    // Verifica match nos aliases
+    if (f.aliases && f.aliases.length > 0) {
+      return f.aliases.some((alias) => {
+        const normalizedAlias = normalizeText(alias);
+        return normalizedMsg.includes(normalizedAlias) || normalizedAlias.includes(normalizedMsg);
+      });
+    }
+
+    return false;
+  });
+
   if (match) {
     const ans = locFor(locale, match.a);
     if (ans) return ans;

@@ -13,8 +13,30 @@
       "q": "atmosfera",
       "a": {
         "pt-BR": "78% nitrogênio, 21% oxigênio, traços de outros gases.",
+        "pt-PT": "78% nitrogénio, 21% oxigénio, traços de outros gases.",
         "en-US": "78% nitrogen, 21% oxygen, trace gases.",
-        "es-ES": "78% nitrógeno, 21% oxígeno y trazas de otros gases."
+        "es-ES": "78% nitrógeno, 21% oxígeno y trazas de otros gases.",
+        "es-MX": "78% nitrógeno, 21% oxígeno y trazas de otros gases.",
+        "pt-PT": "78% nitrogénio, 21% oxigénio, traços de outros gases."
+      }
+    },
+    {
+      "q": "dia",
+      "a": {
+        "pt-BR": "O dia da Terra é de 24 horas.",
+        "en-US": "The day of Earth is 24 hours.",
+        "es-ES": "El día de la Tierra es de 24 horas.",
+        "pt-PT": "O dia da Terra é de 24 horas."
+      }
+    },
+    {
+      "q": "ano",
+      "a": {
+        "pt-BR": "O ano da Terra é de 365,25 dias.",
+        "en-US": "The year of Earth is 365.25 days.",
+        "es-ES": "El año de la Tierra es de 365.25 días.",
+        "es-MX": "El año de la Tierra es de 365.25 días.",
+        "pt-PT": "O ano da Terra é de 365,25 dias."
       }
     }
   ]

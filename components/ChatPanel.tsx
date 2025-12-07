@@ -71,10 +71,17 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
     // Streaming via SSE
     try {
       const params = new URLSearchParams({ bodyId, message, locale });
+      // Adicionar histórico se disponível
+      if (messages.length > 0) {
+        // Enviar apenas as últimas 10 mensagens para não exceder limite de URL
+        const recentHistory = messages.slice(-10);
+        params.append('history', encodeURIComponent(JSON.stringify(recentHistory)));
+      }
       const es = new EventSource(`/api/chat?${params.toString()}`);
       eventSourceRef.current = es;
 
       let isDone = false;
+      let messageCount = 0; // Contador para detectar reconexões
       es.onmessage = (ev) => {
         if (isDone) return;
         try {
@@ -84,32 +91,86 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
             es.close();
             eventSourceRef.current = null;
             setLoading(false);
+            messageCount = 0;
             return;
           }
           const delta: string | undefined = data?.delta;
           if (!delta) return;
 
+          messageCount++;
+
+          // Se receber muitas mensagens de uma vez (possível reconexão), verificar duplicação
+          if (messageCount === 1) {
+            // Primeira mensagem - verificar se já temos texto (reconexão)
+            setMessages((m) => {
+              const cp = m.slice();
+              const last = cp[cp.length - 1];
+              if (last && last.role === 'assistant' && last.text.trim().length > 10) {
+                // Já temos texto - pode ser reconexão, fechar e usar fallback
+                if (eventSourceRef.current) {
+                  eventSourceRef.current.close();
+                  eventSourceRef.current = null;
+                }
+                isDone = true;
+                setLoading(false);
+                return m;
+              }
+              return cp;
+            });
+            if (isDone) return;
+          }
+
           setMessages((m) => {
             const cp = m.slice();
             const last = cp[cp.length - 1];
             if (last && last.role === 'assistant') {
-              const deltaTrimmed = delta.trim();
+              const newText = last.text + delta;
+              const newTextTrimmed = newText.trim();
               const currentText = last.text.trim();
+              const deltaTrimmed = delta.trim();
+
+              // Verificar se o texto completo está sendo repetido (primeira metade = segunda metade)
+              if (newTextTrimmed.length > 30) {
+                const words = newTextTrimmed.split(/\s+/);
+                if (words.length > 6) {
+                  const mid = Math.floor(words.length / 2);
+                  const firstHalf = words
+                    .slice(0, mid)
+                    .join(' ')
+                    .replace(/[.,!?;:]/g, '')
+                    .trim();
+                  const secondHalf = words
+                    .slice(mid)
+                    .join(' ')
+                    .replace(/[.,!?;:]/g, '')
+                    .trim();
+
+                  if (firstHalf === secondHalf && firstHalf.length > 15) {
+                    // Texto completo duplicado - manter apenas a primeira parte
+                    const firstOriginal = words.slice(0, mid).join(' ');
+                    last.text = firstOriginal + (firstOriginal.match(/[.!?]$/) ? '' : '.');
+                    return cp;
+                  }
+                }
+              }
 
               // Verificar duplicação de frase completa (termina com ponto, exclamação ou interrogação)
               if (deltaTrimmed.length > 20 && /[.!?]\s*$/.test(deltaTrimmed)) {
-                // É uma frase completa - verificar se já existe no texto
                 const sentences = currentText.split(/[.!?]\s*/).filter((s) => s.trim().length > 0);
                 const deltaSentence = deltaTrimmed.replace(/[.!?]\s*$/, '').trim();
                 if (sentences.some((s) => s.trim() === deltaSentence)) {
-                  // Frase já existe - duplicação detectada
                   return m;
                 }
               }
 
               // Verificar se o delta completo já está no texto (para evitar duplicação de texto completo)
               if (deltaTrimmed.length > 15 && currentText.includes(deltaTrimmed)) {
-                return m;
+                // Verificar se não está apenas no final (que seria normal)
+                const lastIndex = currentText.lastIndexOf(deltaTrimmed);
+                const isAtEnd = lastIndex === currentText.length - deltaTrimmed.length;
+                if (!isAtEnd) {
+                  return m;
+                }
               }
 
               // Verificar se o texto termina com o mesmo conteúdo (para deltas pequenos)

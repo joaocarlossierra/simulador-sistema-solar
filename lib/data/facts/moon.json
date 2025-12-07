@@ -11,10 +11,430 @@
   "facts": [
     {
       "q": "distancia",
+      "aliases": [
+        "distância",
+        "distance",
+        "quão longe",
+        "longe",
+        "afastamento",
+        "quanto longe",
+        "distancia da terra",
+        "quão distante",
+        "distancia media",
+        "distância média"
+      ],
       "a": {
         "pt-BR": "Aproximadamente 384.400 km da Terra, em média.",
+        "pt-PT": "Aproximadamente 384.400 km da Terra, em média.",
         "en-US": "About 384,400 km from Earth on average.",
-        "es-ES": "Aproximadamente 384.400 km de la Tierra en promedio."
+        "en-GB": "About 384,400 km from Earth on average.",
+        "es-ES": "Aproximadamente 384.400 km de la Tierra en promedio.",
+        "es-MX": "Aproximadamente 384.400 km de la Tierra en promedio.",
+        "es-UY": "Aproximadamente 384.400 km de la Tierra en promedio."
+      }
+    },
+    {
+      "q": "tamanho",
+      "aliases": [
+        "raio",
+        "radius",
+        "tamanho",
+        "size",
+        "diâmetro",
+        "diametro",
+        "diameter",
+        "quão grande",
+        "grandeza"
+      ],
+      "a": {
+        "pt-BR": "Meu raio é de aproximadamente 1.737 km, cerca de 1/4 do raio da Terra.",
+        "pt-PT": "O meu raio é de aproximadamente 1.737 km, cerca de 1/4 do raio da Terra.",
+        "en-US": "My radius is approximately 1,737 km, about 1/4 of Earth's radius.",
+        "en-GB": "My radius is approximately 1,737 km, about 1/4 of Earth's radius.",
+        "es-ES": "Mi radio es aproximadamente 1.737 km, aproximadamente 1/4 del radio de la Tierra.",
+        "es-MX": "Mi radio es aproximadamente 1.737 km, aproximadamente 1/4 del radio de la Tierra.",
+        "es-UY": "Mi radio es aproximadamente 1.737 km, aproximadamente 1/4 del radio de la Tierra."
+      }
+    },
+    {
+      "q": "massa",
+      "aliases": ["peso", "weight", "mass", "quanto pesa", "quanto peso"],
+      "a": {
+        "pt-BR": "Minha massa é de aproximadamente 7,342×10²² kg, cerca de 1/81 da massa da Terra.",
+        "pt-PT": "A minha massa é de aproximadamente 7,342×10²² kg, cerca de 1/81 da massa da Terra.",
+        "en-US": "My mass is approximately 7.342×10²² kg, about 1/81 of Earth's mass.",
+        "en-GB": "My mass is approximately 7.342×10²² kg, about 1/81 of Earth's mass.",
+        "es-ES": "Mi masa es aproximadamente 7,342×10²² kg, aproximadamente 1/81 de la masa de la Tierra.",
+        "es-MX": "Mi masa es aproximadamente 7,342×10²² kg, aproximadamente 1/81 de la masa de la Tierra.",
+        "es-UY": "Mi masa es aproximadamente 7,342×10²² kg, aproximadamente 1/81 de la masa de la Tierra."
+      }
+    },
+    {
+      "q": "temperatura",
+      "aliases": [
+        "temp",
+        "calor",
+        "frio",
+        "heat",
+        "cold",
+        "quente",
+        "frio",
+        "temperatura media",
+        "temperatura média"
+      ],
+      "a": {
+        "pt-BR": "Durante o dia, posso chegar a 127°C, e à noite desço para -173°C. Não tenho atmosfera para reter calor.",
+        "pt-PT": "Durante o dia, posso chegar a 127°C, e à noite desço para -173°C. Não tenho atmosfera para reter calor.",
+        "en-US": "During the day, I can reach 127°C, and at night I drop to -173°C. I have no atmosphere to retain heat.",
+        "en-GB": "During the day, I can reach 127°C, and at night I drop to -173°C. I have no atmosphere to retain heat.",
+        "es-ES": "Durante el día, puedo alcanzar 127°C, y por la noche desciendo a -173°C. No tengo atmósfera para retener calor.",
+        "es-MX": "Durante el día, puedo alcanzar 127°C, y por la noche desciendo a -173°C. No tengo atmósfera para retener calor.",
+        "es-UY": "Durante el día, puedo alcanzar 127°C, y por la noche desciendo a -173°C. No tengo atmósfera para retener calor."
+      }
+    },
+    {
+      "q": "atmosfera",
+      "aliases": [
+        "ar",
+        "air",
+        "atmosfera",
+        "atmosphere",
+        "gases",
+        "oxigenio",
+        "oxigênio",
+        "oxygen"
+      ],
+      "a": {
+        "pt-BR": "Tenho uma atmosfera extremamente tênue, quase inexistente. É composta principalmente de hélio, neônio e argônio.",
+        "pt-PT": "Tenho uma atmosfera extremamente ténue, quase inexistente. É composta principalmente de hélio, néon e árgon.",
+        "en-US": "I have an extremely tenuous atmosphere, almost non-existent. It's mainly composed of helium, neon, and argon.",
+        "en-GB": "I have an extremely tenuous atmosphere, almost non-existent. It's mainly composed of helium, neon, and argon.",
+        "es-ES": "Tengo una atmósfera extremadamente tenue, casi inexistente. Está compuesta principalmente de helio, neón y argón.",
+        "es-MX": "Tengo una atmósfera extremadamente tenue, casi inexistente. Está compuesta principalmente de helio, neón y argón.",
+        "es-UY": "Tengo una atmósfera extremadamente tenue, casi inexistente. Está compuesta principalmente de helio, neón y argón."
+      }
+    },
+    {
+      "q": "superficie",
+      "aliases": [
+        "superfície",
+        "surface",
+        "solo",
+        "ground",
+        "chão",
+        "rochas",
+        "rocks",
+        "craters",
+        "crateras"
+      ],
+      "a": {
+        "pt-BR": "Minha superfície é coberta de poeira e rochas, com milhares de crateras de impacto. Não tenho atividade geológica ativa.",
+        "pt-PT": "A minha superfície é coberta de pó e rochas, com milhares de crateras de impacto. Não tenho atividade geológica ativa.",
+        "en-US": "My surface is covered in dust and rocks, with thousands of impact craters. I have no active geological activity.",
+        "en-GB": "My surface is covered in dust and rocks, with thousands of impact craters. I have no active geological activity.",
+        "es-ES": "Mi superficie está cubierta de polvo y rocas, con miles de cráteres de impacto. No tengo actividad geológica activa.",
+        "es-MX": "Mi superficie está cubierta de polvo y rocas, con miles de cráteres de impacto. No tengo actividad geológica activa.",
+        "es-UY": "Mi superficie está cubierta de polvo y rocas, con miles de cráteres de impacto. No tengo actividad geológica activa."
+      }
+    },
+    {
+      "q": "composição",
+      "aliases": [
+        "composição",
+        "composition",
+        "elementos",
+        "elements",
+        "minerais",
+        "minerals",
+        "rocha",
+        "rock"
+      ],
+      "a": {
+        "pt-BR": "Sou composta principalmente de silicatos, similar à crosta terrestre. Tenho uma crosta, manto e núcleo, mas são muito menores que os da Terra.",
+        "pt-PT": "Sou composta principalmente de silicatos, similar à crosta terrestre. Tenho uma crosta, manto e núcleo, mas são muito menores que os da Terra.",
+        "en-US": "I'm mainly composed of silicates, similar to Earth's crust. I have a crust, mantle, and core, but they're much smaller than Earth's.",
+        "en-GB": "I'm mainly composed of silicates, similar to Earth's crust. I have a crust, mantle, and core, but they're much smaller than Earth's.",
+        "es-ES": "Estoy compuesta principalmente de silicatos, similar a la corteza terrestre. Tengo una corteza, manto y núcleo, pero son mucho más pequeños que los de la Tierra.",
+        "es-MX": "Estoy compuesta principalmente de silicatos, similar a la corteza terrestre. Tengo una corteza, manto y núcleo, pero son mucho más pequeños que los de la Tierra.",
+        "es-UY": "Estoy compuesta principalmente de silicatos, similar a la corteza terrestre. Tengo una corteza, manto y núcleo, pero son mucho más pequeños que los de la Tierra."
+      }
+    },
+    {
+      "q": "orbita",
+      "aliases": [
+        "órbita",
+        "orbit",
+        "revolução",
+        "revolution",
+        "ano",
+        "year",
+        "período orbital",
+        "periodo orbital"
+      ],
+      "a": {
+        "pt-BR": "Levo aproximadamente 27,3 dias para completar uma órbita ao redor da Terra. Minha órbita é quase circular.",
+        "pt-PT": "Levo aproximadamente 27,3 dias para completar uma órbita à volta da Terra. A minha órbita é quase circular.",
+        "en-US": "I take approximately 27.3 days to complete one orbit around Earth. My orbit is almost circular.",
+        "en-GB": "I take approximately 27.3 days to complete one orbit around Earth. My orbit is almost circular.",
+        "es-ES": "Tardo aproximadamente 27,3 días en completar una órbita alrededor de la Tierra. Mi órbita es casi circular.",
+        "es-MX": "Tardo aproximadamente 27,3 días en completar una órbita alrededor de la Tierra. Mi órbita es casi circular.",
+        "es-UY": "Tardo aproximadamente 27,3 días en completar una órbita alrededor de la Tierra. Mi órbita es casi circular."
+      }
+    },
+    {
+      "q": "rotação",
+      "aliases": [
+        "rotação",
+        "rotation",
+        "rotaciona",
+        "rotates",
+        "dia",
+        "day",
+        "período rotacional",
+        "periodo rotacional"
+      ],
+      "a": {
+        "pt-BR": "Meu período de rotação é igual ao meu período orbital - cerca de 27,3 dias. Por isso, sempre mostro a mesma face para a Terra.",
+        "pt-PT": "O meu período de rotação é igual ao meu período orbital - cerca de 27,3 dias. Por isso, mostro sempre a mesma face para a Terra.",
+        "en-US": "My rotation period equals my orbital period - about 27.3 days. That's why I always show the same face to Earth.",
+        "en-GB": "My rotation period equals my orbital period - about 27.3 days. That's why I always show the same face to Earth.",
+        "es-ES": "Mi período de rotación es igual a mi período orbital - aproximadamente 27,3 días. Por eso, siempre muestro la misma cara a la Tierra.",
+        "es-MX": "Mi período de rotación es igual a mi período orbital - aproximadamente 27,3 días. Por eso, siempre muestro la misma cara a la Tierra.",
+        "es-UY": "Mi período de rotación es igual a mi período orbital - aproximadamente 27,3 días. Por eso, siempre muestro la misma cara a la Tierra."
+      }
+    },
+    {
+      "q": "marés",
+      "aliases": ["marés", "tides", "mare", "maremoto", "influencia", "influência", "influence"],
+      "a": {
+        "pt-BR": "Minha gravidade causa as marés na Terra. A atração gravitacional que exerço sobre os oceanos cria o sobe e desce das águas.",
+        "pt-PT": "A minha gravidade causa as marés na Terra. A atração gravitacional que exerço sobre os oceanos cria o sobe e desce das águas.",
+        "en-US": "My gravity causes tides on Earth. The gravitational pull I exert on the oceans creates the rise and fall of the waters.",
+        "en-GB": "My gravity causes tides on Earth. The gravitational pull I exert on the oceans creates the rise and fall of the waters.",
+        "es-ES": "Mi gravedad causa las mareas en la Tierra. La atracción gravitacional que ejerzo sobre los océanos crea el subir y bajar de las aguas.",
+        "es-MX": "Mi gravedad causa las mareas en la Tierra. La atracción gravitacional que ejerzo sobre los océanos crea el subir y bajar de las aguas.",
+        "es-UY": "Mi gravedad causa las mareas en la Tierra. La atracción gravitacional que ejerzo sobre los océanos crea el subir y bajar de las aguas."
+      }
+    },
+    {
+      "q": "gravidade",
+      "aliases": [
+        "gravidade",
+        "gravity",
+        "gravitacional",
+        "gravitational",
+        "força",
+        "force",
+        "atração",
+        "atração gravitacional"
+      ],
+      "a": {
+        "pt-BR": "Minha gravidade é cerca de 1/6 da gravidade terrestre. Se você pesa 60 kg na Terra, pesaria apenas 10 kg aqui.",
+        "pt-PT": "A minha gravidade é cerca de 1/6 da gravidade terrestre. Se pesas 60 kg na Terra, pesarias apenas 10 kg aqui.",
+        "en-US": "My gravity is about 1/6 of Earth's gravity. If you weigh 60 kg on Earth, you'd weigh only 10 kg here.",
+        "en-GB": "My gravity is about 1/6 of Earth's gravity. If you weigh 60 kg on Earth, you'd weigh only 10 kg here.",
+        "es-ES": "Mi gravedad es aproximadamente 1/6 de la gravedad terrestre. Si pesas 60 kg en la Tierra, pesarías solo 10 kg aquí.",
+        "es-MX": "Mi gravedad es aproximadamente 1/6 de la gravedad terrestre. Si pesas 60 kg en la Tierra, pesarías solo 10 kg aquí.",
+        "es-UY": "Mi gravedad es aproximadamente 1/6 de la gravedad terrestre. Si pesas 60 kg en la Tierra, pesarías solo 10 kg aquí."
+      }
+    },
+    {
+      "q": "fases",
+      "aliases": [
+        "fases",
+        "phases",
+        "fase",
+        "phase",
+        "lua cheia",
+        "lua nova",
+        "crescente",
+        "minguante",
+        "full moon",
+        "new moon"
+      ],
+      "a": {
+        "pt-BR": "Tenho 8 fases principais: lua nova, crescente, quarto crescente, crescente gibosa, cheia, minguante gibosa, quarto minguante e minguante. Isso acontece pela posição relativa entre Sol, Terra e eu.",
+        "pt-PT": "Tenho 8 fases principais: lua nova, crescente, quarto crescente, crescente gibosa, cheia, minguante gibosa, quarto minguante e minguante. Isso acontece pela posição relativa entre Sol, Terra e eu.",
+        "en-US": "I have 8 main phases: new moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, last quarter, and waning crescent. This happens due to the relative position between the Sun, Earth, and me.",
+        "en-GB": "I have 8 main phases: new moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, last quarter, and waning crescent. This happens due to the relative position between the Sun, Earth, and me.",
+        "es-ES": "Tengo 8 fases principales: luna nueva, creciente, cuarto creciente, gibosa creciente, luna llena, gibosa menguante, cuarto menguante y menguante. Esto sucede por la posición relativa entre el Sol, la Tierra y yo.",
+        "es-MX": "Tengo 8 fases principales: luna nueva, creciente, cuarto creciente, gibosa creciente, luna llena, gibosa menguante, cuarto menguante y menguante. Esto sucede por la posición relativa entre el Sol, la Tierra y yo.",
+        "es-UY": "Tengo 8 fases principales: luna nueva, creciente, cuarto creciente, gibosa creciente, luna llena, gibosa menguante, cuarto menguante y menguante. Esto sucede por la posición relativa entre el Sol, la Tierra y yo."
+      }
+    },
+    {
+      "q": "eclipses",
+      "aliases": [
+        "eclipses",
+        "eclipses",
+        "eclipse",
+        "eclipse solar",
+        "eclipse lunar",
+        "solar eclipse",
+        "lunar eclipse"
+      ],
+      "a": {
+        "pt-BR": "Eclipses lunares acontecem quando a Terra fica entre o Sol e eu, projetando sua sombra sobre mim. Eclipses solares acontecem quando eu fico entre o Sol e a Terra.",
+        "pt-PT": "Eclipses lunares acontecem quando a Terra fica entre o Sol e eu, projetando a sua sombra sobre mim. Eclipses solares acontecem quando eu fico entre o Sol e a Terra.",
+        "en-US": "Lunar eclipses happen when Earth is between the Sun and me, casting its shadow on me. Solar eclipses happen when I'm between the Sun and Earth.",
+        "en-GB": "Lunar eclipses happen when Earth is between the Sun and me, casting its shadow on me. Solar eclipses happen when I'm between the Sun and Earth.",
+        "es-ES": "Los eclipses lunares ocurren cuando la Tierra está entre el Sol y yo, proyectando su sombra sobre mí. Los eclipses solares ocurren cuando yo estoy entre el Sol y la Tierra.",
+        "es-MX": "Los eclipses lunares ocurren cuando la Tierra está entre el Sol y yo, proyectando su sombra sobre mí. Los eclipses solares ocurren cuando yo estoy entre el Sol y la Tierra.",
+        "es-UY": "Los eclipses lunares ocurren cuando la Tierra está entre el Sol y yo, proyectando su sombra sobre mí. Los eclipses solares ocurren cuando yo estoy entre el Sol y la Tierra."
+      }
+    },
+    {
+      "q": "origem",
+      "aliases": [
+        "origem",
+        "origin",
+        "como nasci",
+        "como se formou",
+        "formação",
+        "formation",
+        "nascimento",
+        "birth"
+      ],
+      "a": {
+        "pt-BR": "A teoria mais aceita é que me formei há cerca de 4,5 bilhões de anos, quando um objeto do tamanho de Marte colidiu com a Terra primitiva, ejetando material que se aglomerou para me formar.",
+        "pt-PT": "A teoria mais aceite é que me formei há cerca de 4,5 mil milhões de anos, quando um objeto do tamanho de Marte colidiu com a Terra primitiva, ejetando material que se aglomerou para me formar.",
+        "en-US": "The most accepted theory is that I formed about 4.5 billion years ago, when a Mars-sized object collided with early Earth, ejecting material that clumped together to form me.",
+        "en-GB": "The most accepted theory is that I formed about 4.5 billion years ago, when a Mars-sized object collided with early Earth, ejecting material that clumped together to form me.",
+        "es-ES": "La teoría más aceptada es que me formé hace aproximadamente 4.500 millones de años, cuando un objeto del tamaño de Marte chocó con la Tierra primitiva, eyectando material que se aglomeró para formarme.",
+        "es-MX": "La teoría más aceptada es que me formé hace aproximadamente 4.500 millones de años, cuando un objeto del tamaño de Marte chocó con la Tierra primitiva, eyectando material que se aglomeró para formarme.",
+        "es-UY": "La teoría más aceptada es que me formé hace aproximadamente 4.500 millones de años, cuando un objeto del tamaño de Marte chocó con la Tierra primitiva, eyectando material que se aglomeró para formarme."
+      }
+    },
+    {
+      "q": "missões",
+      "aliases": [
+        "missões",
+        "missions",
+        "missão",
+        "mission",
+        "apollo",
+        "apolo",
+        "sondas",
+        "probes",
+        "exploração",
+        "exploration"
+      ],
+      "a": {
+        "pt-BR": "A missão Apollo 11 foi a primeira a pousar humanos em mim em 1969. Neil Armstrong e Buzz Aldrin foram os primeiros a caminhar na minha superfície. Também recebi várias sondas como a Luna, Chang'e e outras.",
+        "pt-PT": "A missão Apollo 11 foi a primeira a aterrar humanos em mim em 1969. Neil Armstrong e Buzz Aldrin foram os primeiros a caminhar na minha superfície. Também recebi várias sondas como a Luna, Chang'e e outras.",
+        "en-US": "The Apollo 11 mission was the first to land humans on me in 1969. Neil Armstrong and Buzz Aldrin were the first to walk on my surface. I've also received several probes like Luna, Chang'e, and others.",
+        "en-GB": "The Apollo 11 mission was the first to land humans on me in 1969. Neil Armstrong and Buzz Aldrin were the first to walk on my surface. I've also received several probes like Luna, Chang'e, and others.",
+        "es-ES": "La misión Apolo 11 fue la primera en aterrizar humanos en mí en 1969. Neil Armstrong y Buzz Aldrin fueron los primeros en caminar en mi superficie. También he recibido varias sondas como Luna, Chang'e y otras.",
+        "es-MX": "La misión Apolo 11 fue la primera en aterrizar humanos en mí en 1969. Neil Armstrong y Buzz Aldrin fueron los primeros en caminar en mi superficie. También he recibido varias sondas como Luna, Chang'e y otras.",
+        "es-UY": "La misión Apolo 11 fue la primera en aterrizar humanos en mí en 1969. Neil Armstrong y Buzz Aldrin fueron los primeros en caminar en mi superficie. También he recibido varias sondas como Luna, Chang'e y otras."
+      }
+    },
+    {
+      "q": "água",
+      "aliases": ["água", "water", "gelo", "ice", "h2o", "hidrogenio", "hidrogênio", "hydrogen"],
+      "a": {
+        "pt-BR": "Recentemente descobriram que tenho água congelada em crateras permanentemente sombreadas nos polos. Também há evidências de água em forma de gelo no subsolo.",
+        "pt-PT": "Recentemente descobriram que tenho água congelada em crateras permanentemente sombreadas nos polos. Também há evidências de água em forma de gelo no subsolo.",
+        "en-US": "Recently they discovered that I have frozen water in permanently shadowed craters at the poles. There's also evidence of water in the form of ice underground.",
+        "en-GB": "Recently they discovered that I have frozen water in permanently shadowed craters at the poles. There's also evidence of water in the form of ice underground.",
+        "es-ES": "Recientemente descubrieron que tengo agua congelada en cráteres permanentemente sombreados en los polos. También hay evidencia de agua en forma de hielo bajo tierra.",
+        "es-MX": "Recientemente descubrieron que tengo agua congelada en cráteres permanentemente sombreados en los polos. También hay evidencia de agua en forma de hielo bajo tierra.",
+        "es-UY": "Recientemente descubrieron que tengo agua congelada en cráteres permanentemente sombreados en los polos. También hay evidencia de agua en forma de hielo bajo tierra."
+      }
+    },
+    {
+      "q": "lado escuro",
+      "aliases": [
+        "lado escuro",
+        "dark side",
+        "lado oculto",
+        "hidden side",
+        "face oculta",
+        "far side"
+      ],
+      "a": {
+        "pt-BR": "Não tenho um 'lado escuro' permanente - todos os lados recebem luz solar. Mas tenho um 'lado distante' que nunca é visível da Terra devido à rotação sincronizada.",
+        "pt-PT": "Não tenho um 'lado escuro' permanente - todos os lados recebem luz solar. Mas tenho um 'lado distante' que nunca é visível da Terra devido à rotação sincronizada.",
+        "en-US": "I don't have a permanent 'dark side' - all sides receive sunlight. But I have a 'far side' that's never visible from Earth due to synchronized rotation.",
+        "en-GB": "I don't have a permanent 'dark side' - all sides receive sunlight. But I have a 'far side' that's never visible from Earth due to synchronized rotation.",
+        "es-ES": "No tengo un 'lado oscuro' permanente - todos los lados reciben luz solar. Pero tengo un 'lado lejano' que nunca es visible desde la Tierra debido a la rotación sincronizada.",
+        "es-MX": "No tengo un 'lado oscuro' permanente - todos los lados reciben luz solar. Pero tengo un 'lado lejano' que nunca es visible desde la Tierra debido a la rotación sincronizada.",
+        "es-UY": "No tengo un 'lado oscuro' permanente - todos los lados reciben luz solar. Pero tengo un 'lado lejano' que nunca es visible desde la Tierra debido a la rotación sincronizada."
+      }
+    },
+    {
+      "q": "comparação",
+      "aliases": [
+        "comparação",
+        "comparison",
+        "comparar",
+        "compare",
+        "vs terra",
+        "versus terra",
+        "diferente",
+        "different"
+      ],
+      "a": {
+        "pt-BR": "Sou muito menor que a Terra - meu diâmetro é cerca de 1/4 do terrestre. Minha gravidade é 1/6 da terrestre. Não tenho atmosfera significativa nem campo magnético global.",
+        "pt-PT": "Sou muito menor que a Terra - o meu diâmetro é cerca de 1/4 do terrestre. A minha gravidade é 1/6 da terrestre. Não tenho atmosfera significativa nem campo magnético global.",
+        "en-US": "I'm much smaller than Earth - my diameter is about 1/4 of Earth's. My gravity is 1/6 of Earth's. I have no significant atmosphere or global magnetic field.",
+        "en-GB": "I'm much smaller than Earth - my diameter is about 1/4 of Earth's. My gravity is 1/6 of Earth's. I have no significant atmosphere or global magnetic field.",
+        "es-ES": "Soy mucho más pequeña que la Tierra - mi diámetro es aproximadamente 1/4 del terrestre. Mi gravedad es 1/6 de la terrestre. No tengo atmósfera significativa ni campo magnético global.",
+        "es-MX": "Soy mucho más pequeña que la Tierra - mi diámetro es aproximadamente 1/4 del terrestre. Mi gravedad es 1/6 de la terrestre. No tengo atmósfera significativa ni campo magnético global.",
+        "es-UY": "Soy mucho más pequeña que la Tierra - mi diámetro es aproximadamente 1/4 del terrestre. Mi gravedad es 1/6 de la terrestre. No tengo atmósfera significativa ni campo magnético global."
+      }
+    },
+    {
+      "q": "mitologia",
+      "aliases": [
+        "mitologia",
+        "mythology",
+        "mito",
+        "myth",
+        "nome",
+        "name",
+        "deusa",
+        "goddess",
+        "selene",
+        "artemis"
+      ],
+      "a": {
+        "pt-BR": "Na mitologia grega, sou associada à deusa Selene ou Ártemis. Na romana, sou Diana. Muitas culturas me veem como símbolo de fertilidade, ciclos e feminilidade.",
+        "pt-PT": "Na mitologia grega, sou associada à deusa Selene ou Ártemis. Na romana, sou Diana. Muitas culturas me veem como símbolo de fertilidade, ciclos e feminilidade.",
+        "en-US": "In Greek mythology, I'm associated with the goddess Selene or Artemis. In Roman, I'm Diana. Many cultures see me as a symbol of fertility, cycles, and femininity.",
+        "en-GB": "In Greek mythology, I'm associated with the goddess Selene or Artemis. In Roman, I'm Diana. Many cultures see me as a symbol of fertility, cycles, and femininity.",
+        "es-ES": "En la mitología griega, estoy asociada con la diosa Selene o Artemisa. En la romana, soy Diana. Muchas culturas me ven como símbolo de fertilidad, ciclos y feminidad.",
+        "es-MX": "En la mitología griega, estoy asociada con la diosa Selene o Artemisa. En la romana, soy Diana. Muchas culturas me ven como símbolo de fertilidad, ciclos y feminidad.",
+        "es-UY": "En la mitología griega, estoy asociada con la diosa Selene o Artemisa. En la romana, soy Diana. Muchas culturas me ven como símbolo de fertilidad, ciclos y feminidad."
+      }
+    },
+    {
+      "q": "futuro",
+      "aliases": [
+        "futuro",
+        "future",
+        "colonização",
+        "colonization",
+        "base",
+        "base lunar",
+        "lunar base",
+        "exploração futura"
+      ],
+      "a": {
+        "pt-BR": "Há planos para estabelecer bases lunares permanentes, usar meus recursos (como água e hélio-3) e me tornar um ponto de partida para missões a Marte e além.",
+        "pt-PT": "Há planos para estabelecer bases lunares permanentes, usar os meus recursos (como água e hélio-3) e tornar-me um ponto de partida para missões a Marte e além.",
+        "en-US": "There are plans to establish permanent lunar bases, use my resources (like water and helium-3), and make me a stepping stone for missions to Mars and beyond.",
+        "en-GB": "There are plans to establish permanent lunar bases, use my resources (like water and helium-3), and make me a stepping stone for missions to Mars and beyond.",
+        "es-ES": "Hay planes para establecer bases lunares permanentes, usar mis recursos (como agua y helio-3), y convertirme en un punto de partida para misiones a Marte y más allá.",
+        "es-MX": "Hay planes para establecer bases lunares permanentes, usar mis recursos (como agua y helio-3), y convertirme en un punto de partida para misiones a Marte y más allá.",
+        "es-UY": "Hay planes para establecer bases lunares permanentes, usar mis recursos (como agua y helio-3), y convertirme en un punto de partida para misiones a Marte y más allá."
+      }
+    },
+    {
+      "q": "melhor amigo",
+      "aliases": ["melhor amigo", "best friend", "amigo", "friend", "joão", "joao"],
+      "a": {
+        "pt-BR": "Meu melhor amigo é o João. Depois vem a terra que fica um pouco longe de mim."
       }
     }
   ]

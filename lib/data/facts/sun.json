@@ -11,30 +11,509 @@
   "facts": [
     {
       "q": "temperatura",
+      "aliases": [
+        "temp",
+        "calor",
+        "heat",
+        "fotosfera",
+        "photosphere",
+        "núcleo",
+        "nucleo",
+        "core",
+        "superficie",
+        "surface"
+      ],
       "a": {
-        "pt-BR": "Na fotosfera ~5.500 °C; no núcleo, acima de 15 milhões °C.",
-        "en-US": "Photosphere ~5,500°C; core above 15 million °C.",
-        "es-ES": "Fotosfera ~5.500 °C; núcleo sobre 15 millones °C."
+        "pt-BR": "Na fotosfera, minha temperatura é de aproximadamente 5.500°C. No núcleo, chega a mais de 15 milhões de graus Celsius, onde ocorre a fusão nuclear.",
+        "pt-PT": "Na fotosfera, a minha temperatura é de aproximadamente 5.500°C. No núcleo, chega a mais de 15 milhões de graus Celsius, onde ocorre a fusão nuclear.",
+        "en-US": "In the photosphere, my temperature is approximately 5,500°C. In the core, it reaches over 15 million degrees Celsius, where nuclear fusion occurs.",
+        "en-GB": "In the photosphere, my temperature is approximately 5,500°C. In the core, it reaches over 15 million degrees Celsius, where nuclear fusion occurs.",
+        "es-ES": "En la fotosfera, mi temperatura es aproximadamente 5.500°C. En el núcleo, alcanza más de 15 millones de grados Celsius, donde ocurre la fusión nuclear.",
+        "es-MX": "En la fotosfera, mi temperatura es aproximadamente 5.500°C. En el núcleo, alcanza más de 15 millones de grados Celsius, donde ocurre la fusión nuclear.",
+        "es-UY": "En la fotosfera, mi temperatura es aproximadamente 5.500°C. En el núcleo, alcanza más de 15 millones de grados Celsius, donde ocurre la fusión nuclear."
       }
     },
     {
       "q": "composição",
+      "aliases": [
+        "composição",
+        "composition",
+        "elementos",
+        "elements",
+        "hidrogenio",
+        "hidrogênio",
+        "hydrogen",
+        "helio",
+        "hélio",
+        "helium"
+      ],
       "a": {
-        "pt-BR": "Principalmente hidrogénio (~74%) e hélio (~24%).",
-        "en-US": "Mostly hydrogen (~74%) and helium (~24%).",
-        "es-ES": "Mayormente hidrógeno (~74%) y helio (~24%)."
+        "pt-BR": "Sou composto principalmente de hidrogênio (~74% em massa) e hélio (~24%). Os outros 2% incluem elementos mais pesados como oxigênio, carbono, neônio e ferro.",
+        "pt-PT": "Sou composto principalmente de hidrogénio (~74% em massa) e hélio (~24%). Os outros 2% incluem elementos mais pesados como oxigénio, carbono, néon e ferro.",
+        "en-US": "I'm mainly composed of hydrogen (~74% by mass) and helium (~24%). The other 2% includes heavier elements like oxygen, carbon, neon, and iron.",
+        "en-GB": "I'm mainly composed of hydrogen (~74% by mass) and helium (~24%). The other 2% includes heavier elements like oxygen, carbon, neon, and iron.",
+        "es-ES": "Estoy compuesto principalmente de hidrógeno (~74% en masa) y helio (~24%). El otro 2% incluye elementos más pesados como oxígeno, carbono, neón e hierro.",
+        "es-MX": "Estoy compuesto principalmente de hidrógeno (~74% en masa) y helio (~24%). El otro 2% incluye elementos más pesados como oxígeno, carbono, neón e hierro.",
+        "es-UY": "Estoy compuesto principalmente de hidrógeno (~74% en masa) y helio (~24%). El otro 2% incluye elementos más pesados como oxígeno, carbono, neón e hierro."
+      }
+    },
+    {
+      "q": "tamanho",
+      "aliases": [
+        "tamanho",
+        "size",
+        "raio",
+        "radius",
+        "diâmetro",
+        "diametro",
+        "diameter",
+        "quão grande",
+        "grandeza"
+      ],
+      "a": {
+        "pt-BR": "Meu raio é de aproximadamente 696.340 km, cerca de 109 vezes o raio da Terra. Meu diâmetro é de cerca de 1,39 milhões de quilômetros.",
+        "pt-PT": "O meu raio é de aproximadamente 696.340 km, cerca de 109 vezes o raio da Terra. O meu diâmetro é de cerca de 1,39 milhões de quilómetros.",
+        "en-US": "My radius is approximately 696,340 km, about 109 times Earth's radius. My diameter is about 1.39 million kilometers.",
+        "en-GB": "My radius is approximately 696,340 km, about 109 times Earth's radius. My diameter is about 1.39 million kilometers.",
+        "es-ES": "Mi radio es aproximadamente 696.340 km, aproximadamente 109 veces el radio de la Tierra. Mi diámetro es aproximadamente 1,39 millones de kilómetros.",
+        "es-MX": "Mi radio es aproximadamente 696.340 km, aproximadamente 109 veces el radio de la Tierra. Mi diámetro es aproximadamente 1,39 millones de kilómetros.",
+        "es-UY": "Mi radio es aproximadamente 696.340 km, aproximadamente 109 veces el radio de la Tierra. Mi diámetro es aproximadamente 1,39 millones de kilómetros."
+      }
+    },
+    {
+      "q": "massa",
+      "aliases": ["massa", "mass", "peso", "weight", "quanto pesa", "quanto peso"],
+      "a": {
+        "pt-BR": "Minha massa é de aproximadamente 1,9885×10³⁰ kg, cerca de 333.000 vezes a massa da Terra. Represento 99,86% da massa total do sistema solar.",
+        "pt-PT": "A minha massa é de aproximadamente 1,9885×10³⁰ kg, cerca de 333.000 vezes a massa da Terra. Represento 99,86% da massa total do sistema solar.",
+        "en-US": "My mass is approximately 1.9885×10³⁰ kg, about 333,000 times Earth's mass. I represent 99.86% of the total mass of the solar system.",
+        "en-GB": "My mass is approximately 1.9885×10³⁰ kg, about 333,000 times Earth's mass. I represent 99.86% of the total mass of the solar system.",
+        "es-ES": "Mi masa es aproximadamente 1,9885×10³⁰ kg, aproximadamente 333.000 veces la masa de la Tierra. Represento el 99,86% de la masa total del sistema solar.",
+        "es-MX": "Mi masa es aproximadamente 1,9885×10³⁰ kg, aproximadamente 333.000 veces la masa de la Tierra. Represento el 99,86% de la masa total del sistema solar.",
+        "es-UY": "Mi masa es aproximadamente 1,9885×10³⁰ kg, aproximadamente 333.000 veces la masa de la Tierra. Represento el 99,86% de la masa total del sistema solar."
+      }
+    },
+    {
+      "q": "energia",
+      "aliases": [
+        "energia",
+        "energy",
+        "luz",
+        "light",
+        "radiação",
+        "radiation",
+        "fusão",
+        "fusion",
+        "nuclear",
+        "potência",
+        "power"
+      ],
+      "a": {
+        "pt-BR": "Produzo energia através da fusão nuclear no meu núcleo, convertendo hidrogênio em hélio. Emito cerca de 3,8×10²⁶ watts de potência, equivalente a 4 trilhões de lâmpadas de 100 watts.",
+        "pt-PT": "Produzo energia através da fusão nuclear no meu núcleo, convertendo hidrogénio em hélio. Emito cerca de 3,8×10²⁶ watts de potência, equivalente a 4 biliões de lâmpadas de 100 watts.",
+        "en-US": "I produce energy through nuclear fusion in my core, converting hydrogen into helium. I emit about 3.8×10²⁶ watts of power, equivalent to 4 trillion 100-watt light bulbs.",
+        "en-GB": "I produce energy through nuclear fusion in my core, converting hydrogen into helium. I emit about 3.8×10²⁶ watts of power, equivalent to 4 trillion 100-watt light bulbs.",
+        "es-ES": "Produzco energía a través de la fusión nuclear en mi núcleo, convirtiendo hidrógeno en helio. Emito aproximadamente 3,8×10²⁶ vatios de potencia, equivalente a 4 billones de bombillas de 100 vatios.",
+        "es-MX": "Produzco energía a través de la fusión nuclear en mi núcleo, convirtiendo hidrógeno en helio. Emito aproximadamente 3,8×10²⁶ vatios de potencia, equivalente a 4 billones de bombillas de 100 vatios.",
+        "es-UY": "Produzco energía a través de la fusión nuclear en mi núcleo, convirtiendo hidrógeno en helio. Emito aproximadamente 3,8×10²⁶ vatios de potencia, equivalente a 4 billones de bombillas de 100 vatios."
+      }
+    },
+    {
+      "q": "idade",
+      "aliases": [
+        "idade",
+        "age",
+        "anos",
+        "years",
+        "quanto tempo",
+        "quanto tempo existe",
+        "formação",
+        "formation"
+      ],
+      "a": {
+        "pt-BR": "Tenho aproximadamente 4,6 bilhões de anos. Estou na metade da minha vida útil como estrela da sequência principal.",
+        "pt-PT": "Tenho aproximadamente 4,6 mil milhões de anos. Estou na metade da minha vida útil como estrela da sequência principal.",
+        "en-US": "I'm approximately 4.6 billion years old. I'm in the middle of my lifespan as a main sequence star.",
+        "en-GB": "I'm approximately 4.6 billion years old. I'm in the middle of my lifespan as a main sequence star.",
+        "es-ES": "Tengo aproximadamente 4.600 millones de años. Estoy en la mitad de mi vida útil como estrella de la secuencia principal.",
+        "es-MX": "Tengo aproximadamente 4.600 millones de años. Estoy en la mitad de mi vida útil como estrella de la secuencia principal.",
+        "es-UY": "Tengo aproximadamente 4.600 millones de años. Estoy en la mitad de mi vida útil como estrella de la secuencia principal."
+      }
+    },
+    {
+      "q": "camadas",
+      "aliases": [
+        "camadas",
+        "layers",
+        "estrutura",
+        "structure",
+        "núcleo",
+        "nucleo",
+        "core",
+        "zona radiativa",
+        "zona convectiva",
+        "fotosfera",
+        "cromosfera",
+        "coroa"
+      ],
+      "a": {
+        "pt-BR": "Tenho várias camadas: núcleo (fusão nuclear), zona radiativa, zona convectiva, fotosfera (superfície visível), cromosfera e coroa (atmosfera externa extremamente quente).",
+        "pt-PT": "Tenho várias camadas: núcleo (fusão nuclear), zona radiativa, zona convectiva, fotosfera (superfície visível), cromosfera e coroa (atmosfera externa extremamente quente).",
+        "en-US": "I have several layers: core (nuclear fusion), radiative zone, convective zone, photosphere (visible surface), chromosphere, and corona (extremely hot outer atmosphere).",
+        "en-GB": "I have several layers: core (nuclear fusion), radiative zone, convective zone, photosphere (visible surface), chromosphere, and corona (extremely hot outer atmosphere).",
+        "es-ES": "Tengo varias capas: núcleo (fusión nuclear), zona radiativa, zona convectiva, fotosfera (superficie visible), cromosfera y corona (atmósfera externa extremadamente caliente).",
+        "es-MX": "Tengo varias capas: núcleo (fusión nuclear), zona radiativa, zona convectiva, fotosfera (superficie visible), cromosfera y corona (atmósfera externa extremadamente caliente).",
+        "es-UY": "Tengo varias capas: núcleo (fusión nuclear), zona radiativa, zona convectiva, fotosfera (superficie visible), cromosfera y corona (atmósfera externa extremadamente caliente)."
+      }
+    },
+    {
+      "q": "manchas solares",
+      "aliases": [
+        "manchas solares",
+        "sunspots",
+        "mancha",
+        "spot",
+        "atividade solar",
+        "solar activity"
+      ],
+      "a": {
+        "pt-BR": "Manchas solares são áreas mais frias e escuras na minha superfície, causadas por campos magnéticos intensos. Sua quantidade varia em um ciclo de aproximadamente 11 anos.",
+        "pt-PT": "Manchas solares são áreas mais frias e escuras na minha superfície, causadas por campos magnéticos intensos. A sua quantidade varia num ciclo de aproximadamente 11 anos.",
+        "en-US": "Sunspots are cooler, darker areas on my surface, caused by intense magnetic fields. Their number varies in a cycle of approximately 11 years.",
+        "en-GB": "Sunspots are cooler, darker areas on my surface, caused by intense magnetic fields. Their number varies in a cycle of approximately 11 years.",
+        "es-ES": "Las manchas solares son áreas más frías y oscuras en mi superficie, causadas por campos magnéticos intensos. Su número varía en un ciclo de aproximadamente 11 años.",
+        "es-MX": "Las manchas solares son áreas más frías y oscuras en mi superficie, causadas por campos magnéticos intensos. Su número varía en un ciclo de aproximadamente 11 años.",
+        "es-UY": "Las manchas solares son áreas más frías y oscuras en mi superficie, causadas por campos magnéticos intensos. Su número varía en un ciclo de aproximadamente 11 años."
+      }
+    },
+    {
+      "q": "ventos solares",
+      "aliases": [
+        "ventos solares",
+        "solar wind",
+        "vento",
+        "wind",
+        "partículas",
+        "particles",
+        "vento solar"
+      ],
+      "a": {
+        "pt-BR": "Emito constantemente um fluxo de partículas carregadas chamado vento solar, que se estende por todo o sistema solar e pode afetar os planetas e suas atmosferas.",
+        "pt-PT": "Emito constantemente um fluxo de partículas carregadas chamado vento solar, que se estende por todo o sistema solar e pode afetar os planetas e as suas atmosferas.",
+        "en-US": "I constantly emit a stream of charged particles called solar wind, which extends throughout the solar system and can affect planets and their atmospheres.",
+        "en-GB": "I constantly emit a stream of charged particles called solar wind, which extends throughout the solar system and can affect planets and their atmospheres.",
+        "es-ES": "Emito constantemente un flujo de partículas cargadas llamado viento solar, que se extiende por todo el sistema solar y puede afectar a los planetas y sus atmósferas.",
+        "es-MX": "Emito constantemente un flujo de partículas cargadas llamado viento solar, que se extiende por todo el sistema solar y puede afectar a los planetas y sus atmósferas.",
+        "es-UY": "Emito constantemente un flujo de partículas cargadas llamado viento solar, que se extiende por todo el sistema solar y puede afectar a los planetas y sus atmósferas."
+      }
+    },
+    {
+      "q": "erupções",
+      "aliases": [
+        "erupções",
+        "eruptions",
+        "erupção",
+        "eruption",
+        "chamas",
+        "flares",
+        "cme",
+        "ejeção de massa coronal"
+      ],
+      "a": {
+        "pt-BR": "Erupções solares são explosões intensas de radiação. Ejeções de massa coronal (CME) lançam bilhões de toneladas de material no espaço, podendo causar tempestades geomagnéticas na Terra.",
+        "pt-PT": "Erupções solares são explosões intensas de radiação. Ejeções de massa coronal (CME) lançam biliões de toneladas de material no espaço, podendo causar tempestades geomagnéticas na Terra.",
+        "en-US": "Solar flares are intense bursts of radiation. Coronal mass ejections (CME) launch billions of tons of material into space, which can cause geomagnetic storms on Earth.",
+        "en-GB": "Solar flares are intense bursts of radiation. Coronal mass ejections (CME) launch billions of tons of material into space, which can cause geomagnetic storms on Earth.",
+        "es-ES": "Las erupciones solares son explosiones intensas de radiación. Las eyecciones de masa coronal (CME) lanzan billones de toneladas de material al espacio, lo que puede causar tormentas geomagnéticas en la Tierra.",
+        "es-MX": "Las erupciones solares son explosiones intensas de radiación. Las eyecciones de masa coronal (CME) lanzan billones de toneladas de material al espacio, lo que puede causar tormentas geomagnéticas en la Tierra.",
+        "es-UY": "Las erupciones solares son explosiones intensas de radiación. Las eyecciones de masa coronal (CME) lanzan billones de toneladas de material al espacio, lo que puede causar tormentas geomagnéticas en la Tierra."
+      }
+    },
+    {
+      "q": "gravidade",
+      "aliases": [
+        "gravidade",
+        "gravity",
+        "gravitacional",
+        "gravitational",
+        "força",
+        "force",
+        "atração",
+        "atração gravitacional"
+      ],
+      "a": {
+        "pt-BR": "Minha gravidade mantém todos os planetas em órbita. Na minha superfície, a aceleração gravitacional é cerca de 274 m/s², aproximadamente 28 vezes a da Terra.",
+        "pt-PT": "A minha gravidade mantém todos os planetas em órbita. Na minha superfície, a aceleração gravitacional é cerca de 274 m/s², aproximadamente 28 vezes a da Terra.",
+        "en-US": "My gravity keeps all planets in orbit. On my surface, gravitational acceleration is about 274 m/s², approximately 28 times Earth's.",
+        "en-GB": "My gravity keeps all planets in orbit. On my surface, gravitational acceleration is about 274 m/s², approximately 28 times Earth's.",
+        "es-ES": "Mi gravedad mantiene todos los planetas en órbita. En mi superficie, la aceleración gravitacional es aproximadamente 274 m/s², aproximadamente 28 veces la de la Tierra.",
+        "es-MX": "Mi gravedad mantiene todos los planetas en órbita. En mi superficie, la aceleración gravitacional es aproximadamente 274 m/s², aproximadamente 28 veces la de la Tierra.",
+        "es-UY": "Mi gravedad mantiene todos los planetas en órbita. En mi superficie, la aceleración gravitacional es aproximadamente 274 m/s², aproximadamente 28 veces la de la Tierra."
+      }
+    },
+    {
+      "q": "distância",
+      "aliases": [
+        "distância",
+        "distance",
+        "quão longe",
+        "longe",
+        "unidade astronômica",
+        "unidade astronomica",
+        "ua",
+        "au"
+      ],
+      "a": {
+        "pt-BR": "Estou no centro do sistema solar. A Terra está a aproximadamente 149,6 milhões de km de mim, o que chamamos de 1 Unidade Astronômica (UA).",
+        "pt-PT": "Estou no centro do sistema solar. A Terra está a aproximadamente 149,6 milhões de km de mim, o que chamamos de 1 Unidade Astronómica (UA).",
+        "en-US": "I'm at the center of the solar system. Earth is approximately 149.6 million km away from me, which we call 1 Astronomical Unit (AU).",
+        "en-GB": "I'm at the center of the solar system. Earth is approximately 149.6 million km away from me, which we call 1 Astronomical Unit (AU).",
+        "es-ES": "Estoy en el centro del sistema solar. La Tierra está aproximadamente a 149,6 millones de km de mí, lo que llamamos 1 Unidad Astronómica (UA).",
+        "es-MX": "Estoy en el centro del sistema solar. La Tierra está aproximadamente a 149,6 millones de km de mí, lo que llamamos 1 Unidad Astronómica (UA).",
+        "es-UY": "Estoy en el centro del sistema solar. La Tierra está aproximadamente a 149,6 millones de km de mí, lo que llamamos 1 Unidad Astronómica (UA)."
+      }
+    },
+    {
+      "q": "luz",
+      "aliases": [
+        "luz",
+        "light",
+        "radiação",
+        "radiation",
+        "fótons",
+        "fotons",
+        "photons",
+        "espectro",
+        "spectrum"
+      ],
+      "a": {
+        "pt-BR": "Emito luz em todo o espectro eletromagnético, desde ondas de rádio até raios gama. A luz visível que você vê leva cerca de 8 minutos e 20 segundos para chegar à Terra.",
+        "pt-PT": "Emito luz em todo o espectro eletromagnético, desde ondas de rádio até raios gama. A luz visível que vês leva cerca de 8 minutos e 20 segundos para chegar à Terra.",
+        "en-US": "I emit light across the entire electromagnetic spectrum, from radio waves to gamma rays. The visible light you see takes about 8 minutes and 20 seconds to reach Earth.",
+        "en-GB": "I emit light across the entire electromagnetic spectrum, from radio waves to gamma rays. The visible light you see takes about 8 minutes and 20 seconds to reach Earth.",
+        "es-ES": "Emito luz en todo el espectro electromagnético, desde ondas de radio hasta rayos gamma. La luz visible que ves tarda aproximadamente 8 minutos y 20 segundos en llegar a la Tierra.",
+        "es-MX": "Emito luz en todo el espectro electromagnético, desde ondas de radio hasta rayos gamma. La luz visible que ves tarda aproximadamente 8 minutos y 20 segundos en llegar a la Tierra.",
+        "es-UY": "Emito luz en todo el espectro electromagnético, desde ondas de radio hasta rayos gamma. La luz visible que ves tarda aproximadamente 8 minutos y 20 segundos en llegar a la Tierra."
+      }
+    },
+    {
+      "q": "rotação",
+      "aliases": [
+        "rotação",
+        "rotation",
+        "rotaciona",
+        "rotates",
+        "dia",
+        "day",
+        "período rotacional",
+        "periodo rotacional",
+        "equador",
+        "equator"
+      ],
+      "a": {
+        "pt-BR": "Meu período de rotação varia: no equador, levo cerca de 25 dias terrestres; nos polos, cerca de 35 dias. Isso acontece porque sou uma esfera de gás, não um corpo sólido.",
+        "pt-PT": "O meu período de rotação varia: no equador, levo cerca de 25 dias terrestres; nos polos, cerca de 35 dias. Isso acontece porque sou uma esfera de gás, não um corpo sólido.",
+        "en-US": "My rotation period varies: at the equator, I take about 25 Earth days; at the poles, about 35 days. This happens because I'm a sphere of gas, not a solid body.",
+        "en-GB": "My rotation period varies: at the equator, I take about 25 Earth days; at the poles, about 35 days. This happens because I'm a sphere of gas, not a solid body.",
+        "es-ES": "Mi período de rotación varía: en el ecuador, tardo aproximadamente 25 días terrestres; en los polos, aproximadamente 35 días. Esto sucede porque soy una esfera de gas, no un cuerpo sólido.",
+        "es-MX": "Mi período de rotación varía: en el ecuador, tardo aproximadamente 25 días terrestres; en los polos, aproximadamente 35 días. Esto sucede porque soy una esfera de gas, no un cuerpo sólido.",
+        "es-UY": "Mi período de rotación varía: en el ecuador, tardo aproximadamente 25 días terrestres; en los polos, aproximadamente 35 días. Esto sucede porque soy una esfera de gas, no un cuerpo sólido."
+      }
+    },
+    {
+      "q": "campo magnético",
+      "aliases": [
+        "campo magnético",
+        "magnetic field",
+        "magnetismo",
+        "magnetism",
+        "magnetosfera",
+        "magnetosphere"
+      ],
+      "a": {
+        "pt-BR": "Tenho um campo magnético complexo gerado pelo movimento de plasma carregado. Ele se estende por bilhões de quilômetros, criando a heliosfera.",
+        "pt-PT": "Tenho um campo magnético complexo gerado pelo movimento de plasma carregado. Ele estende-se por biliões de quilómetros, criando a heliosfera.",
+        "en-US": "I have a complex magnetic field generated by the motion of charged plasma. It extends for billions of kilometers, creating the heliosphere.",
+        "en-GB": "I have a complex magnetic field generated by the motion of charged plasma. It extends for billions of kilometres, creating the heliosphere.",
+        "es-ES": "Tengo un campo magnético complejo generado por el movimiento de plasma cargado. Se extiende por billones de kilómetros, creando la heliosfera.",
+        "es-MX": "Tengo un campo magnético complejo generado por el movimiento de plasma cargado. Se extiende por billones de kilómetros, creando la heliosfera.",
+        "es-UY": "Tengo un campo magnético complejo generado por el movimiento de plasma cargado. Se extiende por billones de kilómetros, creando la heliosfera."
+      }
+    },
+    {
+      "q": "futuro",
+      "aliases": [
+        "futuro",
+        "future",
+        "fim",
+        "end",
+        "gigante vermelha",
+        "red giant",
+        "anã branca",
+        "white dwarf",
+        "morte",
+        "death"
+      ],
+      "a": {
+        "pt-BR": "Daqui a cerca de 5 bilhões de anos, vou me expandir em uma gigante vermelha, engolindo Mercúrio, Vênus e possivelmente a Terra. Depois, vou encolher para uma anã branca.",
+        "pt-PT": "Daqui a cerca de 5 mil milhões de anos, vou expandir-me numa gigante vermelha, engolindo Mercúrio, Vénus e possivelmente a Terra. Depois, vou encolher para uma anã branca.",
+        "en-US": "In about 5 billion years, I'll expand into a red giant, swallowing Mercury, Venus, and possibly Earth. Then, I'll shrink to a white dwarf.",
+        "en-GB": "In about 5 billion years, I'll expand into a red giant, swallowing Mercury, Venus, and possibly Earth. Then, I'll shrink to a white dwarf.",
+        "es-ES": "En aproximadamente 5.000 millones de años, me expandiré en una gigante roja, tragando Mercurio, Venus y posiblemente la Tierra. Luego, me encogeré hasta una enana blanca.",
+        "es-MX": "En aproximadamente 5.000 millones de años, me expandiré en una gigante roja, tragando Mercurio, Venus y posiblemente la Tierra. Luego, me encogeré hasta una enana blanca.",
+        "es-UY": "En aproximadamente 5.000 millones de años, me expandiré en una gigante roja, tragando Mercurio, Venus y posiblemente la Tierra. Luego, me encogeré hasta una enana blanca."
+      }
+    },
+    {
+      "q": "importância",
+      "aliases": [
+        "importância",
+        "importance",
+        "vida",
+        "life",
+        "essencial",
+        "essential",
+        "necessário",
+        "necessary",
+        "sustenta",
+        "sustains"
+      ],
+      "a": {
+        "pt-BR": "Sou essencial para a vida na Terra. Forneço luz e calor que permitem a fotossíntese, regulam o clima e mantêm a temperatura adequada para a vida.",
+        "pt-PT": "Sou essencial para a vida na Terra. Forneço luz e calor que permitem a fotossíntese, regulam o clima e mantêm a temperatura adequada para a vida.",
+        "en-US": "I'm essential for life on Earth. I provide light and heat that enable photosynthesis, regulate climate, and maintain the right temperature for life.",
+        "en-GB": "I'm essential for life on Earth. I provide light and heat that enable photosynthesis, regulate climate, and maintain the right temperature for life.",
+        "es-ES": "Soy esencial para la vida en la Tierra. Proporciono luz y calor que permiten la fotosíntesis, regulan el clima y mantienen la temperatura adecuada para la vida.",
+        "es-MX": "Soy esencial para la vida en la Tierra. Proporciono luz y calor que permiten la fotosíntese, regulan el clima y mantienen la temperatura adecuada para la vida.",
+        "es-UY": "Soy esencial para la vida en la Tierra. Proporciono luz y calor que permiten la fotosíntesis, regulan el clima y mantienen la temperatura adecuada para la vida."
+      }
+    },
+    {
+      "q": "observação",
+      "aliases": [
+        "observação",
+        "observation",
+        "telescópio",
+        "telescope",
+        "sondas",
+        "probes",
+        "sonda",
+        "probe",
+        "observar",
+        "observe"
+      ],
+      "a": {
+        "pt-BR": "Várias sondas me estudam, como a SOHO, SDO, Parker Solar Probe e Solar Orbiter. Nunca olhe diretamente para mim sem proteção adequada - posso causar danos permanentes à visão!",
+        "pt-PT": "Várias sondas me estudam, como a SOHO, SDO, Parker Solar Probe e Solar Orbiter. Nunca olhes diretamente para mim sem proteção adequada - posso causar danos permanentes à visão!",
+        "en-US": "Several probes study me, like SOHO, SDO, Parker Solar Probe, and Solar Orbiter. Never look directly at me without proper protection - I can cause permanent eye damage!",
+        "en-GB": "Several probes study me, like SOHO, SDO, Parker Solar Probe, and Solar Orbiter. Never look directly at me without proper protection - I can cause permanent eye damage!",
+        "es-ES": "Varias sondas me estudan, como SOHO, SDO, Parker Solar Probe y Solar Orbiter. ¡Nunca me mires directamente sin protección adecuada - puedo causar daños permanentes en la visión!",
+        "es-MX": "Varias sondas me estudan, como SOHO, SDO, Parker Solar Probe y Solar Orbiter. ¡Nunca me mires directamente sin protección adecuada - puedo causar daños permanentes en la visión!",
+        "es-UY": "Varias sondas me estudan, como SOHO, SDO, Parker Solar Probe y Solar Orbiter. ¡Nunca me mires directamente sin protección adecuada - puedo causar daños permanentes en la visión!"
+      }
+    },
+    {
+      "q": "coroa",
+      "aliases": [
+        "coroa",
+        "corona",
+        "atmosfera externa",
+        "outer atmosphere",
+        "milhões de graus",
+        "millions of degrees"
+      ],
+      "a": {
+        "pt-BR": "Minha coroa, a atmosfera externa, é extremamente quente - pode chegar a milhões de graus Celsius, muito mais quente que minha superfície. Isso ainda é um mistério para os cientistas.",
+        "pt-PT": "A minha coroa, a atmosfera externa, é extremamente quente - pode chegar a milhões de graus Celsius, muito mais quente que a minha superfície. Isso ainda é um mistério para os cientistas.",
+        "en-US": "My corona, the outer atmosphere, is extremely hot - it can reach millions of degrees Celsius, much hotter than my surface. This is still a mystery to scientists.",
+        "en-GB": "My corona, the outer atmosphere, is extremely hot - it can reach millions of degrees Celsius, much hotter than my surface. This is still a mystery to scientists.",
+        "es-ES": "Mi corona, la atmósfera externa, es extremadamente caliente - puede alcanzar millones de grados Celsius, mucho más caliente que mi superficie. Esto sigue siendo un misterio para los científicos.",
+        "es-MX": "Mi corona, la atmósfera externa, es extremadamente caliente - puede alcanzar millones de grados Celsius, mucho más caliente que mi superficie. Esto sigue siendo un misterio para los científicos.",
+        "es-UY": "Mi corona, la atmósfera externa, es extremadamente caliente - puede alcanzar millones de grados Celsius, mucho más caliente que mi superficie. Esto sigue siendo un misterio para los científicos."
+      }
+    },
+    {
+      "q": "tipo",
+      "aliases": [
+        "tipo",
+        "type",
+        "classe",
+        "class",
+        "estrela",
+        "star",
+        "anã amarela",
+        "yellow dwarf",
+        "g2v",
+        "sequência principal"
+      ],
+      "a": {
+        "pt-BR": "Sou uma estrela anã amarela do tipo G2V, na sequência principal. Isso significa que estou fundindo hidrogênio em hélio no meu núcleo de forma estável.",
+        "pt-PT": "Sou uma estrela anã amarela do tipo G2V, na sequência principal. Isso significa que estou a fundir hidrogénio em hélio no meu núcleo de forma estável.",
+        "en-US": "I'm a yellow dwarf star of type G2V, on the main sequence. This means I'm stably fusing hydrogen into helium in my core.",
+        "en-GB": "I'm a yellow dwarf star of type G2V, on the main sequence. This means I'm stably fusing hydrogen into helium in my core.",
+        "es-ES": "Soy una estrella enana amarilla de tipo G2V, en la secuencia principal. Esto significa que estoy fusionando hidrógeno en helio en mi núcleo de forma estable.",
+        "es-MX": "Soy una estrella enana amarilla de tipo G2V, en la secuencia principal. Esto significa que estoy fusionando hidrógeno en helio en mi núcleo de forma estable.",
+        "es-UY": "Soy una estrella enana amarilla de tipo G2V, en la secuencia principal. Esto significa que estoy fusionando hidrógeno en helio en mi núcleo de forma estable."
+      }
+    },
+    {
+      "q": "comparação",
+      "aliases": [
+        "comparação",
+        "comparison",
+        "comparar",
+        "compare",
+        "vs outras estrelas",
+        "versus outras estrelas",
+        "tamanho relativo"
+      ],
+      "a": {
+        "pt-BR": "Sou uma estrela de tamanho médio. Existem estrelas muito maiores (supergigantes) e muito menores (anãs vermelhas). Estou na faixa intermediária, o que me dá uma vida útil de cerca de 10 bilhões de anos.",
+        "pt-PT": "Sou uma estrela de tamanho médio. Existem estrelas muito maiores (supergigantes) e muito menores (anãs vermelhas). Estou na faixa intermédia, o que me dá uma vida útil de cerca de 10 mil milhões de anos.",
+        "en-US": "I'm a medium-sized star. There are much larger stars (supergiants) and much smaller ones (red dwarfs). I'm in the intermediate range, which gives me a lifespan of about 10 billion years.",
+        "en-GB": "I'm a medium-sized star. There are much larger stars (supergiants) and much smaller ones (red dwarfs). I'm in the intermediate range, which gives me a lifespan of about 10 billion years.",
+        "es-ES": "Soy una estrella de tamaño medio. Hay estrellas mucho más grandes (supergigantes) y mucho más pequeñas (enanas rojas). Estoy en el rango intermedio, lo que me da una vida útil de aproximadamente 10.000 millones de años.",
+        "es-MX": "Soy una estrella de tamaño medio. Hay estrellas mucho más grandes (supergigantes) y mucho más pequeñas (enanas rojas). Estoy en el rango intermedio, lo que me da una vida útil de aproximadamente 10.000 millones de años.",
+        "es-UY": "Soy una estrella de tamaño medio. Hay estrellas mucho más grandes (supergigantes) y mucho más pequeñas (enanas rojas). Estoy en el rango intermedio, lo que me da una vida útil de aproximadamente 10.000 millones de años."
+      }
+    },
+    {
+      "q": "mitologia",
+      "aliases": [
+        "mitologia",
+        "mythology",
+        "mito",
+        "myth",
+        "nome",
+        "name",
+        "deus",
+        "god",
+        "apolo",
+        "apollo",
+        "ra",
+        "hélios"
+      ],
+      "a": {
+        "pt-BR": "Em várias mitologias, sou adorado como deus. Os gregos me chamavam de Hélios, os romanos de Sol, os egípcios de Rá. Sou símbolo de vida, poder e iluminação.",
+        "pt-PT": "Em várias mitologias, sou adorado como deus. Os gregos chamavam-me de Hélios, os romanos de Sol, os egípcios de Rá. Sou símbolo de vida, poder e iluminação.",
+        "en-US": "In various mythologies, I'm worshipped as a god. The Greeks called me Helios, the Romans Sol, the Egyptians Ra. I'm a symbol of life, power, and enlightenment.",
+        "en-GB": "In various mythologies, I'm worshipped as a god. The Greeks called me Helios, the Romans Sol, the Egyptians Ra. I'm a symbol of life, power, and enlightenment.",
+        "es-ES": "En varias mitologías, soy adorado como dios. Los griegos me llamaban Helios, los romanos Sol, los egipcios Ra. Soy símbolo de vida, poder e iluminación.",
+        "es-MX": "En varias mitologías, soy adorado como dios. Los griegos me llamaban Helios, los romanos Sol, los egipcios Ra. Soy símbolo de vida, poder e iluminación.",
+        "es-UY": "En varias mitologías, soy adorado como dios. Los griegos me llamaban Helios, los romanos Sol, los egipcios Ra. Soy símbolo de vida, poder e iluminación."
       }
     },
     {
       "q": "joão",
+      "aliases": ["joão", "joao", "john melão", "john melao"],
       "a": {
         "pt-BR": "John Melão ? Meu grande amigo, meu astronauta, ele prometeu que vem me ver !",
+        "pt-PT": "John Melão ? Meu grande amigo, meu astronauta, ele prometeu que vem me visitar !",
         "en-US": "John Melão ? My great friend, my astronaut, he promised he'll come visit me.",
+        "en-GB": "John Melão ? My great friend, my astronaut, he promised he'll come visit me.",
         "es-ES": "John Melão ? Mi gran amigo, mi astronauta, prometió que vendrá a visitarme.",
         "es-MX": "John Melão ? Mi gran amigo, mi astronauta, prometió que vendrá a visitarme.",
-        "es-UY": "John Melão ? Mi gran amigo, mi astronauta, prometió que vendrá a visitarme.",
-        "pt-PT": "John Melão ? Meu grande amigo, meu astronauta, ele prometeu que vem me visitar.",
-        "en-GB": "John Melão ? My great friend, my astronaut, he promised he'll come visit me."
+        "es-UY": "John Melão ? Mi gran amigo, mi astronauta, prometió que vendrá a visitarme."
       }
     }
   ]

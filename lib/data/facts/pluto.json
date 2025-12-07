@@ -24,6 +24,23 @@
         "en-US": "Charon is its largest moon, almost a binary system.",
         "es-ES": "Caronte es su luna mayor, casi un sistema binario."
       }
+    },
+    {
+      "q": "João",
+      "aliases": ["John Melão"],
+      "a": {
+        "pt-BR": "ACho que sei quem é, Jonh Melão !",
+        "en-US": "I know who he is, John Melão !",
+        "es-ES": "Sé que soy, John Melão !"
+      }
+    },
+    {
+      "q": "Planeta",
+      "a": {
+        "pt-BR": "Sou um planeta anão gelado do Cinturão de Kuiper. Deixei de ser planeta em 2006 pela UAI.",
+        "en-US": "I'm an icy dwarf planet in the Kuiper Belt. I became a dwarf planet in 2006 by the IAU.",
+        "es-ES": "Soy un planeta enano helado del Cinturón de Kuiper. Convertí en enano planeta en 2006 por la UAI."
+      }
     }
   ]
 }

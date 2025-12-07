@@ -24,6 +24,28 @@
         "en-US": "Evidence of subsurface ocean.",
         "es-ES": "Evidencias de océano subterráneo."
       }
+    },
+    {
+      "q": "Céu",
+      "a": {
+        "pt-BR": "Eu nem lembro se eu tenho atmosfera ou não."
+      }
+    },
+    {
+      "q": "Coelho",
+      "a": {
+        "pt-BR": "Acho que não tem coelho por aqui.",
+        "en-US": "I don't think there's a rabbit here.",
+        "es-ES": "No creo que haya un conejo aquí."
+      }
+    },
+    {
+      "q": "João",
+      "a": {
+        "pt-BR": "ACho que sei quem é, Jonh Melão !",
+        "en-US": "I know who he is, John Melão !",
+        "es-ES": "Sé que soy, John Melão !"
+      }
     }
   ]
 }

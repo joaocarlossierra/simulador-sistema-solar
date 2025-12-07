@@ -24,6 +24,22 @@
         "en-US": "Retrograde and very slow rotation.",
         "es-ES": "Rotación retrógrada y muy lenta."
       }
+    },
+    {
+      "q": "dia",
+      "a": {
+        "pt-BR": "O dia de Vênus é de 243 dias terrestres.",
+        "en-US": "Venus' day is 243 Earth days.",
+        "es-ES": "El día de Venus es de 243 días terrestres."
+      }
+    },
+    {
+      "q": "ano",
+      "a": {
+        "pt-BR": "O ano de Vênus é de 224,7 dias terrestres, mais curto que o dia. Mas não sei se é um ano ou um dia.",
+        "en-US": "Venus' year is 224.7 Earth days, shorter than the day. But I don't know if it's a year or a day.",
+        "es-ES": "El año de Venus es de 224.7 días terrestres, más corto que el día. Pero no sé si es un año o un día."
+      }
     }
   ]
 }
