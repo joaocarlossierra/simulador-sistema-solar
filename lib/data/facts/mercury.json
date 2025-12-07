@@ -9,9 +9,21 @@
     "es-UY": "Soy Mercurio, pequeño y cercano al Sol."
   },
   "facts": [
-    { "q": "temperatura", "a": { "pt-BR": "Varia muito: dias escaldantes e noites geladas.", "en-US": "Huge variation: scorching days and freezing nights.", "es-ES": "Gran variación: días abrasadores y noches heladas." } },
-    { "q": "nucleo", "a": { "pt-BR": "Núcleo metálico grande em proporção.", "en-US": "Large metallic core in proportion.", "es-ES": "Núcleo metálico grande en proporción." } }
+    {
+      "q": "temperatura",
+      "a": {
+        "pt-BR": "Varia muito: dias escaldantes e noites geladas.",
+        "en-US": "Huge variation: scorching days and freezing nights.",
+        "es-ES": "Gran variación: días abrasadores y noches heladas."
+      }
+    },
+    {
+      "q": "nucleo",
+      "a": {
+        "pt-BR": "Núcleo metálico grande em proporção.",
+        "en-US": "Large metallic core in proportion.",
+        "es-ES": "Núcleo metálico grande en proporción."
+      }
+    }
   ]
 }
-
-

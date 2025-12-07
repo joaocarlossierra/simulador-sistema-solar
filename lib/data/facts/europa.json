@@ -9,9 +9,21 @@
     "es-UY": "Soy Europa, luna helada con posible océano subterráneo."
   },
   "facts": [
-    { "q": "oceano", "a": { "pt-BR": "Oceano salgado abaixo do gelo pode abrigar vida.", "en-US": "Salty ocean beneath ice may harbour life.", "es-ES": "Océano salado bajo el hielo podría albergar vida." } },
-    { "q": "superfície", "a": { "pt-BR": "Superfície jovem e pouco craterada.", "en-US": "Young, low-crater surface.", "es-ES": "Superficie joven y con pocas cráteres." } }
+    {
+      "q": "oceano",
+      "a": {
+        "pt-BR": "Oceano salgado abaixo do gelo pode abrigar vida.",
+        "en-US": "Salty ocean beneath ice may harbour life.",
+        "es-ES": "Océano salado bajo el hielo podría albergar vida."
+      }
+    },
+    {
+      "q": "superfície",
+      "a": {
+        "pt-BR": "Superfície jovem e pouco craterada.",
+        "en-US": "Young, low-crater surface.",
+        "es-ES": "Superficie joven y con pocas cráteres."
+      }
+    }
   ]
 }
-
-

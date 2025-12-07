@@ -9,9 +9,21 @@
     "es-UY": "Soy Urano, un gigante de hielo inclinado casi de lado."
   },
   "facts": [
-    { "q": "inclinação", "a": { "pt-BR": "Eixo inclinado ~98°.", "en-US": "Axial tilt ~98°.", "es-ES": "Inclinación axial ~98°." } },
-    { "q": "cor", "a": { "pt-BR": "Tom azul-esverdeado por metano.", "en-US": "Blue-green hue due to methane.", "es-ES": "Tono verde azulado por el metano." } }
+    {
+      "q": "inclinação",
+      "a": {
+        "pt-BR": "Eixo inclinado ~98°.",
+        "en-US": "Axial tilt ~98°.",
+        "es-ES": "Inclinación axial ~98°."
+      }
+    },
+    {
+      "q": "cor",
+      "a": {
+        "pt-BR": "Tom azul-esverdeado por metano.",
+        "en-US": "Blue-green hue due to methane.",
+        "es-ES": "Tono verde azulado por el metano."
+      }
+    }
   ]
 }
-
-

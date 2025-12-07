@@ -170,7 +170,7 @@ export const bodies: Body[] = [
     type: 'moon',
     meanDistanceKm: 238_000,
     radiusKm: 252.1,
-    massKg: 1.080e20,
+    massKg: 1.08e20,
     color: 0xeef9ff,
   },
   {

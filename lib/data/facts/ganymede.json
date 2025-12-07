@@ -9,9 +9,21 @@
     "es-UY": "Soy Ganímedes, la luna más grande del sistema solar."
   },
   "facts": [
-    { "q": "campo magnético", "a": { "pt-BR": "Possuo um campo magnético próprio.", "en-US": "I have my own magnetic field.", "es-ES": "Poseo un campo magnético propio." } },
-    { "q": "oceano", "a": { "pt-BR": "Evidências de oceano subterrâneo.", "en-US": "Evidence of subsurface ocean.", "es-ES": "Evidencias de océano subterráneo." } }
+    {
+      "q": "campo magnético",
+      "a": {
+        "pt-BR": "Possuo um campo magnético próprio.",
+        "en-US": "I have my own magnetic field.",
+        "es-ES": "Poseo un campo magnético propio."
+      }
+    },
+    {
+      "q": "oceano",
+      "a": {
+        "pt-BR": "Evidências de oceano subterrâneo.",
+        "en-US": "Evidence of subsurface ocean.",
+        "es-ES": "Evidencias de océano subterráneo."
+      }
+    }
   ]
 }
-
-

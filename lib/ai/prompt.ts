@@ -31,7 +31,14 @@ export function maybePersonaGreetingReply(
 ): string | null {
   const text = userMessage.toLowerCase();
   const greetings = ['oi', 'olá', 'ola', 'hello', 'hi', 'hey', 'salve', 'hola'];
-  const aboutMe = ['quem é você', 'quem é voce', 'sobre você', 'sobre voce', 'about you', 'who are you'];
+  const aboutMe = [
+    'quem é você',
+    'quem é voce',
+    'sobre você',
+    'sobre voce',
+    'about you',
+    'who are you',
+  ];
   const mentionsBody = bodyName.toLowerCase() && text.includes(bodyName.toLowerCase());
   const isGreeting = greetings.some((g) => text.startsWith(g));
   const asksAbout = aboutMe.some((p) => text.includes(p)) || mentionsBody;
@@ -41,5 +48,3 @@ export function maybePersonaGreetingReply(
   }
   return null;
 }
-
-

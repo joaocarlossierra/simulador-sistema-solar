@@ -9,9 +9,21 @@
     "es-UY": "Soy Marte, el planeta rojo y objetivo de muchas misiones."
   },
   "facts": [
-    { "q": "olympus", "a": { "pt-BR": "Tenho o Monte Olimpo, o maior vulcão do sistema.", "en-US": "I host Olympus Mons, the largest volcano in the system.", "es-ES": "Tengo Olympus Mons, el volcán más grande del sistema." } },
-    { "q": "atmosfera", "a": { "pt-BR": "Atmosfera fina, majoritariamente CO₂.", "en-US": "Thin atmosphere, mostly CO₂.", "es-ES": "Atmósfera fina, mayormente CO₂." } }
+    {
+      "q": "olympus",
+      "a": {
+        "pt-BR": "Tenho o Monte Olimpo, o maior vulcão do sistema.",
+        "en-US": "I host Olympus Mons, the largest volcano in the system.",
+        "es-ES": "Tengo Olympus Mons, el volcán más grande del sistema."
+      }
+    },
+    {
+      "q": "atmosfera",
+      "a": {
+        "pt-BR": "Atmosfera fina, majoritariamente CO₂.",
+        "en-US": "Thin atmosphere, mostly CO₂.",
+        "es-ES": "Atmósfera fina, mayormente CO₂."
+      }
+    }
   ]
 }
-
-

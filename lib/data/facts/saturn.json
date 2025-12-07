@@ -9,9 +9,21 @@
     "es-UY": "Soy Saturno, famoso por mis espectaculares anillos."
   },
   "facts": [
-    { "q": "aneis", "a": { "pt-BR": "Meus anéis são compostos de gelo e rochas.", "en-US": "My rings are made of ice and rock.", "es-ES": "Mis anillos están hechos de hielo y roca." } },
-    { "q": "densidade", "a": { "pt-BR": "Menor densidade média entre os planetas.", "en-US": "Lowest average density among planets.", "es-ES": "Menor densidad media entre los planetas." } }
+    {
+      "q": "aneis",
+      "a": {
+        "pt-BR": "Meus anéis são compostos de gelo e rochas.",
+        "en-US": "My rings are made of ice and rock.",
+        "es-ES": "Mis anillos están hechos de hielo y roca."
+      }
+    },
+    {
+      "q": "densidade",
+      "a": {
+        "pt-BR": "Menor densidade média entre os planetas.",
+        "en-US": "Lowest average density among planets.",
+        "es-ES": "Menor densidad media entre los planetas."
+      }
+    }
   ]
 }
-
-

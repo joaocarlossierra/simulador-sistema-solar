@@ -9,9 +9,21 @@
     "es-UY": "Soy Tritón, luna de Neptuno con órbita retrógrada."
   },
   "facts": [
-    { "q": "geiseres", "a": { "pt-BR": "Possui gêiseres de nitrogênio.", "en-US": "Features nitrogen geysers.", "es-ES": "Presenta géiseres de nitrógeno." } },
-    { "q": "captura", "a": { "pt-BR": "Provável objeto capturado do Cinturão de Kuiper.", "en-US": "Likely a captured Kuiper Belt object.", "es-ES": "Probable objeto capturado del Cinturón de Kuiper." } }
+    {
+      "q": "geiseres",
+      "a": {
+        "pt-BR": "Possui gêiseres de nitrogênio.",
+        "en-US": "Features nitrogen geysers.",
+        "es-ES": "Presenta géiseres de nitrógeno."
+      }
+    },
+    {
+      "q": "captura",
+      "a": {
+        "pt-BR": "Provável objeto capturado do Cinturão de Kuiper.",
+        "en-US": "Likely a captured Kuiper Belt object.",
+        "es-ES": "Probable objeto capturado del Cinturón de Kuiper."
+      }
+    }
   ]
 }
-
-

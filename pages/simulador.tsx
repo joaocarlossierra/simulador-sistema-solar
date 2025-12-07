@@ -26,7 +26,7 @@ export default function SimuladorPage() {
   const [settingsOpen, setSettingsOpen] = React.useState(false);
   const [planetScale, setPlanetScale] = React.useState(3); // padrão aumentado
   const [clearAllSignal, setClearAllSignal] = React.useState(0);
-  const [distanceScale, setDistanceScale] = React.useState(0.6); // 1.0 = base; <1 comprime
+  const [distanceScale, setDistanceScale] = React.useState(1.0); // 1.0 = base; <1 comprime
 
   // Constantes utilizadas para cálculo de raio visual
   const EARTH_RADIUS_KM = 6371;
@@ -94,7 +94,13 @@ export default function SimuladorPage() {
     }
     const starsGeometry = new THREE.BufferGeometry();
     starsGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-    const starsMaterial = new THREE.PointsMaterial({ color: 0xffffff, size: 12, sizeAttenuation: true, transparent: true, opacity: 0.8 });
+    const starsMaterial = new THREE.PointsMaterial({
+      color: 0xffffff,
+      size: 12,
+      sizeAttenuation: true,
+      transparent: true,
+      opacity: 0.8,
+    });
     const starField = new THREE.Points(starsGeometry, starsMaterial);
     scene.add(starField);
 
@@ -111,7 +117,8 @@ export default function SimuladorPage() {
     objectsRef.current = [];
     const objects: RenderItem[] = objectsRef.current;
 
-    const SCALE_DISTANCE_BASE = 1e-5; // base de distâncias (ajustada por distanceScaleRef)
+    // Base dinâmica de distâncias: definida após conhecer o raio visual do Sol
+    let DISTANCE_BASE = 0; // será calculada para posicionar a Terra a ~k * raio do Sol
 
     // Helper to create a sphere for a body
     function createBodySphere(body: Body, parent?: THREE.Object3D) {
@@ -177,6 +184,17 @@ export default function SimuladorPage() {
     sunItem.mesh.position.set(0, 0, 0);
     idToObject[sun.id] = sunItem;
 
+    // Define base de distância visando que a Terra fique a ~k * raio do Sol
+    const earth = bodies.find((b) => b.id === 'earth');
+    const sunVisualRadius = (sunItem.mesh as any).userData.baseRadius as number;
+    if (earth && typeof earth.meanDistanceKm === 'number') {
+      const TARGET_EARTH_MULTIPLIER = 20; // Terra a ~20x o raio visual do Sol
+      DISTANCE_BASE = (TARGET_EARTH_MULTIPLIER * sunVisualRadius) / earth.meanDistanceKm;
+    } else {
+      // fallback razoável caso dados não estejam disponíveis
+      DISTANCE_BASE = 2e-4;
+    }
+
     // Planets and moons
     for (const b of bodies.filter((b) => b.id !== 'sun')) {
       const parent = b.parentId ? idToObject[b.parentId]?.mesh : undefined;
@@ -231,7 +249,12 @@ export default function SimuladorPage() {
           typeof item.body.meanDistanceKm === 'number'
         ) {
           item.angle += item.speed;
-          const r = item.body.meanDistanceKm * SCALE_DISTANCE_BASE * distanceScaleRef.current;
+          const scaled = item.body.meanDistanceKm * DISTANCE_BASE * distanceScaleRef.current;
+          const parentRadius = ((item.parent as any)?.userData?.baseRadius as number) ?? 0;
+          const selfRadius = ((item.mesh as any)?.userData?.baseRadius as number) ?? 0;
+          const ORBIT_MARGIN = 200;
+          const minR = parentRadius + selfRadius + ORBIT_MARGIN;
+          const r = Math.max(minR, scaled);
           item.mesh.position.set(Math.cos(item.angle) * r, 0, Math.sin(item.angle) * r);
         }
       }
@@ -281,13 +304,20 @@ export default function SimuladorPage() {
         <Button variant="secondary" onClick={() => setLangOpen(true)} aria-label={t('language')}>
           {getLocaleFlag(locale)}
         </Button>
-        <Button variant="secondary" onClick={() => setSettingsOpen(true)} aria-label="Configurações">
+        <Button
+          variant="secondary"
+          onClick={() => setSettingsOpen(true)}
+          aria-label="Configurações"
+        >
           ⚙️
         </Button>
       </div>
       {/* Modal de configurações: distância e escala */}
       <Modal open={settingsOpen} onClose={() => setSettingsOpen(false)} title="Configurações">
-        <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
+        <div
+          className="panel"
+          style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}
+        >
           <label style={{ whiteSpace: 'nowrap' }}>Distância orbital</label>
           <input
             type="range"

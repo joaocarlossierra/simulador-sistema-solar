@@ -9,9 +9,21 @@
     "es-UY": "Soy Encélado, una luna con géiseres de agua."
   },
   "facts": [
-    { "q": "plumas", "a": { "pt-BR": "Emite plumas de gelo/água no polo sul.", "en-US": "Emits ice/water plumes at the south pole.", "es-ES": "Emite penachos de hielo/agua en el polo sur." } },
-    { "q": "oceano", "a": { "pt-BR": "Evidências de oceano global subsuperficial.", "en-US": "Evidence of a global subsurface ocean.", "es-ES": "Evidencias de un océano subsuperficial global." } }
+    {
+      "q": "plumas",
+      "a": {
+        "pt-BR": "Emite plumas de gelo/água no polo sul.",
+        "en-US": "Emits ice/water plumes at the south pole.",
+        "es-ES": "Emite penachos de hielo/agua en el polo sur."
+      }
+    },
+    {
+      "q": "oceano",
+      "a": {
+        "pt-BR": "Evidências de oceano global subsuperficial.",
+        "en-US": "Evidence of a global subsurface ocean.",
+        "es-ES": "Evidencias de un océano subsuperficial global."
+      }
+    }
   ]
 }
-
-

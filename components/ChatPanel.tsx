@@ -17,6 +17,7 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
   const [messages, setMessages] = React.useState<Message[]>([]);
   const [input, setInput] = React.useState('');
   const [loading, setLoading] = React.useState(false);
+  const eventSourceRef = React.useRef<EventSource | null>(null);
 
   // Persistência por corpo
   React.useEffect(() => {
@@ -54,7 +55,14 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
   }, [clearSignal]);
 
   const onSend = async () => {
-    if (!input.trim() || !bodyId) return;
+    if (!input.trim() || !bodyId || loading) return;
+
+    // Fechar conexão anterior se existir
+    if (eventSourceRef.current) {
+      eventSourceRef.current.close();
+      eventSourceRef.current = null;
+    }
+
     const message = input.trim();
     setInput('');
     setMessages((m) => [...m, { role: 'user', text: message }, { role: 'assistant', text: '' }]);
@@ -64,20 +72,51 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
     try {
       const params = new URLSearchParams({ bodyId, message, locale });
       const es = new EventSource(`/api/chat?${params.toString()}`);
+      eventSourceRef.current = es;
+
+      let isDone = false;
       es.onmessage = (ev) => {
+        if (isDone) return;
         try {
           const data = JSON.parse(ev.data);
           if (Array.isArray(data) && data[0] === 'done') {
+            isDone = true;
             es.close();
+            eventSourceRef.current = null;
             setLoading(false);
             return;
           }
           const delta: string | undefined = data?.delta;
           if (!delta) return;
+
           setMessages((m) => {
             const cp = m.slice();
             const last = cp[cp.length - 1];
             if (last && last.role === 'assistant') {
+              const deltaTrimmed = delta.trim();
+              const currentText = last.text.trim();
+
+              // Verificar duplicação de frase completa (termina com ponto, exclamação ou interrogação)
+              if (deltaTrimmed.length > 20 && /[.!?]\s*$/.test(deltaTrimmed)) {
+                // É uma frase completa - verificar se já existe no texto
+                const sentences = currentText.split(/[.!?]\s*/).filter((s) => s.trim().length > 0);
+                const deltaSentence = deltaTrimmed.replace(/[.!?]\s*$/, '').trim();
+                if (sentences.some((s) => s.trim() === deltaSentence)) {
+                  // Frase já existe - duplicação detectada
+                  return m;
+                }
+              }
+
+              // Verificar se o delta completo já está no texto (para evitar duplicação de texto completo)
+              if (deltaTrimmed.length > 15 && currentText.includes(deltaTrimmed)) {
+                return m;
+              }
+
+              // Verificar se o texto termina com o mesmo conteúdo (para deltas pequenos)
+              if (deltaTrimmed.length <= 15 && currentText.endsWith(deltaTrimmed)) {
+                return m;
+              }
+
               last.text += delta;
             }
             return cp;
@@ -85,8 +124,12 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
         } catch {}
       };
       es.onerror = () => {
-        es.close();
-        setLoading(false);
+        if (!isDone) {
+          isDone = true;
+          es.close();
+          eventSourceRef.current = null;
+          setLoading(false);
+        }
       };
     } catch (e) {
       // Fallback não-stream (POST)
@@ -114,6 +157,16 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
     }
   };
 
+  // Limpar EventSource ao desmontar ou mudar bodyId
+  React.useEffect(() => {
+    return () => {
+      if (eventSourceRef.current) {
+        eventSourceRef.current.close();
+        eventSourceRef.current = null;
+      }
+    };
+  }, [bodyId]);
+
   const onClear = () => {
     if (!bodyId) return;
     setMessages([]);
@@ -131,7 +184,14 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
         <select
           value={bodyId || ''}
           onChange={(e) => onChangeBody && onChangeBody(e.target.value)}
-          style={{ flex: 1, padding: 8, borderRadius: 8, background: '#0b1020', color: '#fff', border: '1px solid #333' }}
+          style={{
+            flex: 1,
+            padding: 8,
+            borderRadius: 8,
+            background: '#0b1020',
+            color: '#fff',
+            border: '1px solid #333',
+          }}
         >
           <option value="" disabled>
             {t('selectBody')}
@@ -155,8 +215,12 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
             <div
               className="panel"
               style={{
-                background: m.role === 'user' ? '#1f6feb' : 'rgba(255,255,255,0.06)',
+                background: m.role === 'user' ? '#1f6feb' : 'rgba(11, 16, 32, 0.95)',
                 color: '#fff',
+                padding: '12px 16px',
+                borderRadius: 8,
+                maxWidth: '85%',
+                wordWrap: 'break-word',
               }}
             >
               {m.text}
@@ -164,7 +228,19 @@ export function ChatPanel({ bodyId, onChangeBody, clearSignal, onClearAll }: Cha
           </div>
         ))}
         {loading ? (
-          <div className="panel" style={{ opacity: 0.8, maxWidth: 180 }}>{t('typing') || 'digitando...'}</div>
+          <div
+            className="panel"
+            style={{
+              background: 'rgba(11, 16, 32, 0.95)',
+              color: '#fff',
+              padding: '12px 16px',
+              borderRadius: 8,
+              maxWidth: 180,
+              opacity: 0.8,
+            }}
+          >
+            {t('typing') || 'digitando...'}
+          </div>
         ) : null}
       </div>
       <div className="row">

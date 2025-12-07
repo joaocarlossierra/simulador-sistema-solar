@@ -6,9 +6,10 @@ import { getLocaleFlag } from '@/lib/i18n/flags';
 
 type MenuProps = {
   onOpenLanguage: () => void;
+  onNewConversation?: () => void;
 };
 
-export function Menu({ onOpenLanguage }: MenuProps) {
+export function Menu({ onOpenLanguage, onNewConversation }: MenuProps) {
   const router = useRouter();
   const { t, locale } = useI18n();
 
@@ -19,7 +20,17 @@ export function Menu({ onOpenLanguage }: MenuProps) {
         <Button onClick={() => router.push('/simulador')} style={{ minWidth: 160 }}>
           {t('play')}
         </Button>
-        <Button variant="secondary" onClick={onOpenLanguage} style={{ minWidth: 56 }} aria-label={t('language')}>
+        {onNewConversation ? (
+          <Button variant="secondary" onClick={onNewConversation} style={{ minWidth: 160 }}>
+            {t('newConversation')}
+          </Button>
+        ) : null}
+        <Button
+          variant="secondary"
+          onClick={onOpenLanguage}
+          style={{ minWidth: 56 }}
+          aria-label={t('language')}
+        >
           {getLocaleFlag(locale)}
         </Button>
       </div>

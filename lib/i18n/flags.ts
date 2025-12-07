@@ -13,4 +13,3 @@ const LOCALE_TO_FLAG: Record<Locale, string> = {
 export function getLocaleFlag(locale: Locale): string {
   return LOCALE_TO_FLAG[locale] ?? '🏳️';
 }
-

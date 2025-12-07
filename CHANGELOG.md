@@ -10,4 +10,4 @@ Aqui você encontra um resumo claro e direto sobre as novidades do Simulador de 
 - Novo: Suporte a idiomas — Português (Brasil e Portugal), Inglês (EUA e Reino Unido) e Espanhol (Espanha, México e Uruguai).
 - Experiência: Carregamento rápido e navegação fluida.
 
-Observação: Esta é a primeira versão pública. Envie seu feedback para ajudarmos a melhorar! 
+Observação: Esta é a primeira versão pública. Envie seu feedback para ajudarmos a melhorar!

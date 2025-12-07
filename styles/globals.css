@@ -17,6 +17,13 @@ body {
     'Apple Color Emoji',
     'Segoe UI Emoji';
   background: #0b1020;
+  /* Imagem de fundo de universo */
+  /* Para usar uma imagem local, coloque-a em /public/universe-bg.jpg e substitua a URL abaixo */
+  background-image: url('https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?q=80&w=2070&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
   color: #eef1f7;
   overflow: hidden; /* evitar scroll global */
 }

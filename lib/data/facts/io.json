@@ -9,9 +9,21 @@
     "es-UY": "Soy Ío, la luna más volcánica del sistema."
   },
   "facts": [
-    { "q": "vulcões", "a": { "pt-BR": "Centenas de vulcões ativos.", "en-US": "Hundreds of active volcanoes.", "es-ES": "Cientos de volcanes activos." } },
-    { "q": "enxofre", "a": { "pt-BR": "Cores causadas por compostos de enxofre.", "en-US": "Colours from sulfur compounds.", "es-ES": "Colores por compuestos de azufre." } }
+    {
+      "q": "vulcões",
+      "a": {
+        "pt-BR": "Centenas de vulcões ativos.",
+        "en-US": "Hundreds of active volcanoes.",
+        "es-ES": "Cientos de volcanes activos."
+      }
+    },
+    {
+      "q": "enxofre",
+      "a": {
+        "pt-BR": "Cores causadas por compostos de enxofre.",
+        "en-US": "Colours from sulfur compounds.",
+        "es-ES": "Colores por compuestos de azufre."
+      }
+    }
   ]
 }
-
-

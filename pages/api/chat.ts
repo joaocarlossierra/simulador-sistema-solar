@@ -30,7 +30,11 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       const body = getBodyById(bodyId);
       // Tentar facts/persona primeiro (sem repetição de persona)
       let sent = false;
-      const facts = matchFactsReply(message, locale, body ? (await import(`@/lib/data/facts/${body.id}.json`)).default : undefined);
+      const facts = matchFactsReply(
+        message,
+        locale,
+        body ? (await import(`@/lib/data/facts/${body.id}.json`)).default : undefined,
+      );
       if (facts) {
         for (const part of facts.split(' ')) {
           send(part + ' ');
@@ -38,7 +42,12 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         }
         sent = true;
       } else if (body) {
-        const persona = maybePersonaGreetingReply(message, locale, Object.values(body.name)[0], (await import(`@/lib/data/facts/${body.id}.json`)).default);
+        const persona = maybePersonaGreetingReply(
+          message,
+          locale,
+          Object.values(body.name)[0],
+          (await import(`@/lib/data/facts/${body.id}.json`)).default,
+        );
         if (persona) {
           for (const part of persona.split(' ')) send(part + ' ');
           sent = true;
@@ -46,7 +55,13 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       }
 
       if (!sent) {
-        await streamOpenAI(message, locale, body ? Object.values(body.name)[0] : 'body', undefined, send);
+        await streamOpenAI(
+          message,
+          locale,
+          body ? Object.values(body.name)[0] : 'body',
+          undefined,
+          send,
+        );
       }
       res.write('data: ["done"]\n\n');
       res.end();

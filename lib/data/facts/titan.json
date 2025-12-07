@@ -9,9 +9,21 @@
     "es-UY": "Soy Titán, luna con atmósfera densa y lagos de metano."
   },
   "facts": [
-    { "q": "atmósfera", "a": { "pt-BR": "Atmosfera rica em nitrogênio.", "en-US": "Nitrogen-rich atmosphere.", "es-ES": "Atmósfera rica en nitrógeno." } },
-    { "q": "lagos", "a": { "pt-BR": "Lagos de metano/etano nas regiões polares.", "en-US": "Methane/ethane lakes near the poles.", "es-ES": "Lagos de metano/etano en las regiones polares." } }
+    {
+      "q": "atmósfera",
+      "a": {
+        "pt-BR": "Atmosfera rica em nitrogênio.",
+        "en-US": "Nitrogen-rich atmosphere.",
+        "es-ES": "Atmósfera rica en nitrógeno."
+      }
+    },
+    {
+      "q": "lagos",
+      "a": {
+        "pt-BR": "Lagos de metano/etano nas regiões polares.",
+        "en-US": "Methane/ethane lakes near the poles.",
+        "es-ES": "Lagos de metano/etano en las regiones polares."
+      }
+    }
   ]
 }
-
-

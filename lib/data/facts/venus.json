@@ -9,9 +9,21 @@
     "es-UY": "Soy Venus, cubierta de nubes densas y muy caliente."
   },
   "facts": [
-    { "q": "efeito estufa", "a": { "pt-BR": "Efeito estufa extremo eleva a temperatura da superfície.", "en-US": "Runaway greenhouse effect heats the surface.", "es-ES": "Efecto invernadero extremo calienta la superficie." } },
-    { "q": "rotação", "a": { "pt-BR": "Rotação retrógrada e muito lenta.", "en-US": "Retrograde and very slow rotation.", "es-ES": "Rotación retrógrada y muy lenta." } }
+    {
+      "q": "efeito estufa",
+      "a": {
+        "pt-BR": "Efeito estufa extremo eleva a temperatura da superfície.",
+        "en-US": "Runaway greenhouse effect heats the surface.",
+        "es-ES": "Efecto invernadero extremo calienta la superficie."
+      }
+    },
+    {
+      "q": "rotação",
+      "a": {
+        "pt-BR": "Rotação retrógrada e muito lenta.",
+        "en-US": "Retrograde and very slow rotation.",
+        "es-ES": "Rotación retrógrada y muy lenta."
+      }
+    }
   ]
 }
-
-
