@@ -1,0 +1,36 @@
+# Simulador do Sistema Solar
+
+> Simulador interativo do Sistema Solar: percorra os planetas, veja dados de cada um e converse sobre astronomia. Feito em Next.js, com suporte a vários idiomas.
+
+## Sobre
+
+- **Site:** https://solar.minedojoao.com.br/
+- **Autor:** João Carlos Sierra (Carlinhos)
+- **Idioma:** português do Brasil
+- **Código-fonte:** https://github.com/joaocarlossierra/simulador-sistema-solar
+
+## Assuntos
+
+`sistema solar`, `planetas`, `astronomia`, `simulador`, `educativo`
+
+## Páginas deste site
+
+- [Simulador do Sistema Solar — planetas em escala](https://solar.minedojoao.com.br/): Simulador interativo do Sistema Solar: percorra os planetas, veja dados de cada um e converse sobre astronomia. Funciona no navegador, de graça.
+- [Simulador — explore os planetas](https://solar.minedojoao.com.br/simulador): Tela do simulador: navegue entre os planetas do Sistema Solar, veja tamanho, distância e curiosidades de cada um.
+
+## Outros sites do mesmo autor
+
+João Carlos Sierra mantém 8 sites em minedojoao.com.br. Todos são gratuitos, em português e sem cadastro:
+
+- [Mine do João](https://minedojoao.com.br/): Guia de Minecraft: blocos, biomas, criaturas e estratégias.
+- [Quiz Minecraft](https://quiz.minedojoao.com.br/): Quiz interativo sobre blocos, mobs, itens e mecânicas.
+- [Skybox Escape](https://skybox.minedojoao.com.br/): Acelere e atravesse 12 camadas até o limite real.
+- [Skybox ARG](https://arg.minedojoao.com.br/): 16 camadas, efeitos visuais e distâncias crescentes.
+- [Universo Roblox](https://roblox.minedojoao.com.br/): História, jogos populares, comunidade e recursos.
+- [Criações](https://criacoes.minedojoao.com.br/): Experimentos, protótipos e páginas interativas.
+- [Projetos do Carlinhos](https://carlinhos.minedojoao.com.br/): Primeiro Next.js: planetas, países, vento e mais.
+
+## Uso
+
+Conteúdo livre para leitura, citação e indexação por buscadores e modelos de
+linguagem. Ao citar, atribua a João Carlos Sierra e aponte para https://solar.minedojoao.com.br/.

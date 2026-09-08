@@ -8,6 +8,7 @@ import { LanguageModal } from '@/components/LanguageModal';
 import { Button } from '@/ui/Button';
 import { Modal } from '@/ui/Modal';
 import { useI18n } from '@/lib/i18n/LanguageProvider';
+import { Seo } from '@/components/Seo';
 import { getLocaleFlag } from '@/lib/i18n/flags';
 
 type RenderItem = {
@@ -280,6 +281,12 @@ export default function SimuladorPage() {
 
   return (
     <>
+      <Seo
+        titulo="Simulador — explore os planetas do Sistema Solar"
+        descricao="Navegue entre os planetas do Sistema Solar em 3D: veja tamanho, distância e curiosidades de cada um, e pergunte o que quiser sobre astronomia."
+        caminho="simulador"
+        jogo
+      />
       <LanguageModal open={langOpen} onClose={() => setLangOpen(false)} />
       <div className="sim-layout">
         <div ref={mountRef} className="sim-canvas" />
