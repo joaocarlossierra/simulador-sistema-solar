@@ -1,0 +1,80 @@
+# robots.txt — solar.minedojoao.com.br
+# Busca tradicional e busca por IA são ambas bem-vindas neste site.
+
+User-agent: *
+Allow: /
+
+# OpenAI
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+Allow: /
+
+# Google
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: GoogleOther
+Allow: /
+
+# Microsoft / Bing
+User-agent: bingbot
+User-agent: msnbot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Apple
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta
+User-agent: meta-externalagent
+User-agent: FacebookBot
+Allow: /
+
+# Amazon
+User-agent: Amazonbot
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckAssistBot
+User-agent: DuckDuckBot
+Allow: /
+
+# Mistral
+User-agent: MistralAI-User
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+Allow: /
+
+# Common Crawl (alimenta vários LLMs)
+User-agent: CCBot
+Allow: /
+
+# Outros
+User-agent: YouBot
+User-agent: Diffbot
+User-agent: Bytespider
+User-agent: PetalBot
+User-agent: Timpibot
+User-agent: ImagesiftBot
+Allow: /
+
+# Conteúdo em Markdown para ingestão por LLM
+# https://solar.minedojoao.com.br/llms.txt
+
+Sitemap: https://solar.minedojoao.com.br/sitemap.xml
